@@ -1,0 +1,2404 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>广西崇左靖西 · 5日宽松自驾行程（暂定）</title>
+  <meta name="description" content="6人D2–D5租1台7座MPV广西5日宽松自驾行程：南宁宿1晚不提车，明仕连住2晚，轻装往返德天瀑布，靖西渠洋湖与鹅泉日落。">
+  <style>
+:root {
+--bg-canvas: #F7FAF6;
+--bg-surface: #FFFFFF;
+--bg-chrome: #E9F2E8;
+--bg-rail: #ECF4EC;
+--bg-expanded: #F3F8F3;
+--ink-primary: #172B1F;
+--ink-secondary: #435D4D;
+--ink-muted: #567060;
+--ink-on-accent: #FFFFFF;
+--ink-on-accent-soft: #D7F2E1;
+--accent: #246E43;
+--accent-hover: #1C5935;
+--accent-soft: #E5F1E6;
+--accent-soft-hover: #D6E9D8;
+--accent-bar: #4E9E6E;
+--accent-bar-track: #E3EFE4;
+--pending-ink: #965310;
+--pending-bg: #FFF5E6;
+--pending-border: #E8CAA0;
+--border-subtle: #D5E4D6;
+--border-strong: #B6D0B9;
+--border-active: #7BB58F;
+--radius-sm: 8px;
+--radius-md: 12px;
+--radius-lg: 14px;
+--radius-pill: 999px;
+--shadow-card: 0 2px 10px rgba(23, 56, 36, 0.04);
+--shadow-active: 0 8px 20px rgba(36, 110, 67, 0.16);
+--ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+--font-sans: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", system-ui, -apple-system, sans-serif;
+}
+*,
+*::before,
+*::after {
+box-sizing: border-box;
+margin: 0;
+padding: 0;
+}
+html {
+font-size: 16px;
+background-color: var(--bg-canvas);
+color: var(--ink-primary);
+font-family: var(--font-sans);
+-webkit-font-smoothing: antialiased;
+-webkit-text-size-adjust: 100%;
+text-rendering: optimizeLegibility;
+scrollbar-color: #B4CCB8 #EEF5EE;
+scrollbar-width: thin;
+}
+body {
+min-height: 100vh;
+background-color: var(--bg-canvas);
+color: var(--ink-primary);
+line-height: 1.55;
+font-variant-numeric: tabular-nums;
+caret-color: var(--accent);
+}
+::selection {
+background: #CBE5D2;
+color: #12281B;
+}
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-track { background: #EEF5EE; }
+::-webkit-scrollbar-thumb { background: #B4CCB8; border-radius: 999px; }
+::-webkit-scrollbar-thumb:hover { background: #8EB396; }
+a {
+color: inherit;
+text-decoration: none;
+text-underline-offset: 0.18em;
+}
+button,
+label,
+summary,
+a {
+-webkit-tap-highlight-color: rgba(36, 110, 67, 0.14);
+touch-action: manipulation;
+}
+button {
+font: inherit;
+color: inherit;
+background: none;
+border: none;
+cursor: pointer;
+}
+:focus-visible {
+outline: 2px solid var(--accent);
+outline-offset: 2px;
+}
+.sr-radio {
+position: fixed;
+top: 0;
+left: -9999px;
+width: 1px;
+height: 1px;
+opacity: 0;
+pointer-events: none;
+}
+.skip-link {
+position: absolute;
+left: -9999px;
+top: 8px;
+z-index: 100;
+padding: 10px 16px;
+background: var(--accent);
+color: var(--ink-on-accent);
+border-radius: var(--radius-sm);
+font-size: 0.875rem;
+font-weight: 600;
+}
+.skip-link:focus { left: 16px; }
+.sr-only {
+position: absolute;
+width: 1px;
+height: 1px;
+padding: 0;
+margin: -1px;
+overflow: hidden;
+clip: rect(0, 0, 0, 0);
+white-space: nowrap;
+border: 0;
+}
+.topbar {
+position: sticky;
+top: 0;
+z-index: 30;
+background: var(--bg-chrome);
+border-bottom: 1px solid var(--border-subtle);
+}
+.topbar-inner {
+max-width: 1440px;
+margin: 0 auto;
+padding: 16px 36px;
+display: flex;
+align-items: center;
+justify-content: space-between;
+gap: 20px;
+flex-wrap: wrap;
+}
+.brand-group {
+display: flex;
+align-items: center;
+gap: 12px;
+flex-wrap: wrap;
+}
+.brand-title {
+font-size: 1.375rem;
+font-weight: 700;
+color: #143622;
+letter-spacing: -0.01em;
+line-height: 1.25;
+}
+.status-pill {
+display: inline-flex;
+align-items: center;
+gap: 5px;
+padding: 3px 10px;
+border-radius: var(--radius-pill);
+background: var(--pending-bg);
+color: var(--pending-ink);
+border: 1px solid var(--pending-border);
+font-size: 0.75rem;
+font-weight: 600;
+white-space: nowrap;
+}
+.trip-meta {
+display: flex;
+align-items: center;
+gap: 24px;
+flex-wrap: wrap;
+font-size: 0.875rem;
+color: var(--ink-secondary);
+}
+.trip-meta-item {
+display: inline-flex;
+align-items: baseline;
+gap: 6px;
+}
+.trip-meta-item strong {
+color: #143622;
+font-weight: 600;
+}
+.day-switcher-wrap {
+max-width: 1440px;
+margin: 0 auto;
+padding: 20px 36px 12px;
+}
+.day-strip {
+display: grid;
+grid-template-columns: repeat(5, minmax(0, 1fr));
+gap: 14px;
+}
+.day-tab {
+cursor: pointer;
+user-select: none;
+-webkit-user-select: none;
+text-align: left;
+background: var(--bg-surface);
+border: 1px solid var(--border-subtle);
+border-radius: var(--radius-lg);
+padding: 13px 16px 14px;
+display: flex;
+flex-direction: column;
+justify-content: space-between;
+gap: 6px;
+transition: background-color 180ms var(--ease-out),
+border-color 180ms var(--ease-out),
+box-shadow 180ms var(--ease-out);
+}
+.day-tab:hover {
+border-color: var(--border-active);
+}
+.day-tab-top {
+display: flex;
+justify-content: space-between;
+align-items: baseline;
+gap: 8px;
+font-size: 0.78rem;
+font-weight: 600;
+color: var(--ink-secondary);
+white-space: nowrap;
+}
+.day-tab-route {
+font-size: 0.975rem;
+font-weight: 700;
+line-height: 1.3;
+color: var(--ink-primary);
+}
+.mileage-track {
+margin-top: 4px;
+height: 6px;
+border-radius: var(--radius-pill);
+background: var(--accent-bar-track);
+overflow: hidden;
+}
+.mileage-fill {
+height: 100%;
+border-radius: var(--radius-pill);
+background: var(--accent-bar);
+}
+.workspace {
+max-width: 1440px;
+margin: 0 auto;
+padding: 12px 36px 48px;
+display: grid;
+grid-template-columns: minmax(0, 1fr) 368px;
+gap: 32px;
+align-items: start;
+}
+.day-view {
+display: none;
+}
+.day-header {
+display: flex;
+justify-content: space-between;
+align-items: flex-end;
+gap: 16px;
+flex-wrap: wrap;
+padding-top: 6px;
+padding-bottom: 16px;
+margin-bottom: 16px;
+border-bottom: 1px solid var(--border-subtle);
+}
+.day-title {
+font-size: 1.375rem;
+font-weight: 700;
+color: #143622;
+line-height: 1.3;
+}
+.day-span {
+margin-top: 6px;
+font-size: 0.875rem;
+color: var(--ink-secondary);
+max-width: 68ch;
+}
+.day-header-actions {
+display: flex;
+align-items: center;
+gap: 10px;
+flex-wrap: wrap;
+}
+.day-total-badge {
+display: inline-flex;
+align-items: center;
+gap: 6px;
+background: var(--bg-chrome);
+color: #195332;
+font-size: 0.875rem;
+font-weight: 700;
+padding: 7px 14px;
+border-radius: var(--radius-pill);
+}
+.toggle-all-btn {
+display: none;
+align-items: center;
+gap: 5px;
+padding: 7px 12px;
+border-radius: var(--radius-pill);
+border: 1px solid var(--border-subtle);
+background: var(--bg-surface);
+color: var(--ink-secondary);
+font-size: 0.8125rem;
+font-weight: 600;
+transition: border-color 150ms var(--ease-out), color 150ms var(--ease-out), background-color 150ms var(--ease-out);
+}
+.has-js .toggle-all-btn {
+display: inline-flex;
+}
+.toggle-all-btn:hover {
+border-color: var(--border-active);
+color: var(--accent);
+background: var(--bg-expanded);
+}
+.leg-list {
+display: flex;
+flex-direction: column;
+gap: 12px;
+}
+.leg-card {
+background: var(--bg-surface);
+border: 1px solid var(--border-subtle);
+border-radius: var(--radius-lg);
+box-shadow: var(--shadow-card);
+overflow: hidden;
+transition: border-color 180ms var(--ease-out), box-shadow 180ms var(--ease-out);
+}
+.leg-main {
+padding: 16px 20px 14px;
+display: grid;
+grid-template-columns: 88px minmax(0, 1fr) auto;
+gap: 16px;
+align-items: start;
+}
+.leg-time-col {
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+gap: 6px;
+}
+.leg-time {
+font-size: 1.125rem;
+font-weight: 700;
+color: #1A5233;
+line-height: 1.2;
+}
+.leg-status {
+display: inline-block;
+font-size: 0.75rem;
+font-weight: 600;
+padding: 2px 8px;
+border-radius: var(--radius-pill);
+background: var(--pending-bg);
+color: var(--pending-ink);
+border: 1px solid var(--pending-border);
+}
+.leg-body {
+min-width: 0;
+}
+.leg-heading {
+font-size: 1rem;
+font-weight: 700;
+color: var(--ink-primary);
+line-height: 1.38;
+}
+.leg-summary {
+margin-top: 6px;
+font-size: 0.875rem;
+color: var(--ink-secondary);
+line-height: 1.6;
+max-width: 66ch;
+}
+.leg-media-row {
+margin-top: 10px;
+display: grid;
+grid-template-columns: 176px minmax(0, 1fr);
+gap: 14px;
+align-items: start;
+}
+.leg-media-row .leg-summary {
+margin-top: 0;
+}
+.spot-thumb-btn {
+position: relative;
+display: block;
+cursor: pointer;
+width: 100%;
+aspect-ratio: 16 / 10;
+border-radius: var(--radius-sm);
+overflow: hidden;
+border: 1px solid var(--border-subtle);
+background: var(--bg-chrome);
+transition: border-color 160ms var(--ease-out), box-shadow 160ms var(--ease-out);
+}
+.spot-thumb-btn:hover {
+border-color: var(--accent);
+box-shadow: 0 4px 12px rgba(36, 110, 67, 0.14);
+}
+.spot-thumb-img {
+display: block;
+width: 100%;
+height: 100%;
+object-fit: cover;
+transition: transform 220ms var(--ease-out);
+}
+.spot-thumb-btn:hover .spot-thumb-img {
+transform: scale(1.03);
+}
+.spot-thumb-badge {
+position: absolute;
+right: 6px;
+bottom: 6px;
+display: inline-flex;
+align-items: center;
+gap: 3px;
+padding: 2px 7px;
+border-radius: var(--radius-pill);
+background: rgba(20, 54, 34, 0.78);
+color: #FFFFFF;
+font-size: 0.75rem;
+font-weight: 600;
+line-height: 1.25;
+}
+.spot-thumb-badge svg { width: 11px; height: 11px; }
+.leg-actions-col {
+display: flex;
+flex-direction: column;
+align-items: flex-end;
+gap: 10px;
+min-width: 146px;
+}
+.leg-distance {
+text-align: right;
+font-size: 0.84rem;
+font-weight: 700;
+color: var(--accent);
+line-height: 1.3;
+}
+.leg-distance span {
+display: block;
+font-size: 0.75rem;
+font-weight: 500;
+color: var(--ink-muted);
+}
+.map-actions {
+display: flex;
+align-items: center;
+gap: 6px;
+}
+.map-btn {
+display: inline-flex;
+align-items: center;
+justify-content: center;
+gap: 5px;
+min-height: 36px;
+padding: 6px 12px;
+border-radius: var(--radius-pill);
+font-size: 0.78rem;
+font-weight: 600;
+white-space: nowrap;
+transition: background-color 150ms var(--ease-out), color 150ms var(--ease-out);
+}
+.map-btn-primary {
+background: var(--accent);
+color: var(--ink-on-accent);
+}
+.map-btn-primary:hover { background: var(--accent-hover); }
+.map-btn-secondary {
+background: var(--accent-soft);
+color: #1A5233;
+}
+.map-btn-secondary:hover { background: var(--accent-soft-hover); }
+.map-btn svg { width: 13px; height: 13px; flex-shrink: 0; }
+.leg-more {
+border-top: 1px solid #E8F0E8;
+background: var(--bg-expanded);
+}
+.leg-more-trigger {
+list-style: none;
+cursor: pointer;
+user-select: none;
+-webkit-user-select: none;
+padding: 9px 20px 9px 124px;
+display: flex;
+align-items: center;
+justify-content: space-between;
+gap: 10px;
+font-size: 0.8125rem;
+font-weight: 600;
+color: #1F5B39;
+transition: background-color 150ms var(--ease-out);
+}
+.leg-more-trigger::-webkit-details-marker { display: none; }
+.leg-more-trigger:hover {
+background: #E9F3EA;
+}
+.leg-more-label-close { display: none; }
+.leg-more[open] .leg-more-label-open { display: none; }
+.leg-more[open] .leg-more-label-close { display: inline; }
+.leg-chevron {
+width: 16px;
+height: 16px;
+color: var(--accent);
+flex-shrink: 0;
+transition: transform 180ms var(--ease-out);
+}
+.leg-more[open] .leg-chevron {
+transform: rotate(180deg);
+}
+.leg-details {
+border-top: 1px dashed var(--border-strong);
+padding: 12px 20px 15px 124px;
+}
+.detail-grid {
+display: grid;
+grid-template-columns: repeat(3, minmax(0, 1fr));
+gap: 12px 18px;
+}
+.detail-item dt {
+font-size: 0.75rem;
+color: var(--ink-muted);
+margin-bottom: 2px;
+}
+.detail-item dd {
+font-size: 0.84rem;
+font-weight: 600;
+color: var(--ink-primary);
+line-height: 1.4;
+}
+.detail-footer {
+margin-top: 12px;
+padding-top: 10px;
+border-top: 1px dashed var(--border-strong);
+display: flex;
+align-items: center;
+justify-content: space-between;
+gap: 12px;
+flex-wrap: wrap;
+}
+.detail-tip {
+font-size: 0.8125rem;
+color: var(--ink-secondary);
+line-height: 1.5;
+max-width: 60ch;
+}
+.copy-place-btn {
+display: none;
+align-items: center;
+gap: 5px;
+padding: 6px 11px;
+border-radius: var(--radius-sm);
+border: 1px solid var(--border-strong);
+background: var(--bg-surface);
+color: #1A5233;
+font-size: 0.75rem;
+font-weight: 600;
+white-space: nowrap;
+transition: background-color 150ms var(--ease-out), border-color 150ms var(--ease-out);
+}
+.has-js .copy-place-btn { display: inline-flex; }
+.copy-place-btn:hover { border-color: var(--accent); background: var(--accent-soft); }
+.copy-place-btn svg { width: 13px; height: 13px; }
+.day-footer-nav {
+margin-top: 20px;
+display: flex;
+justify-content: space-between;
+align-items: center;
+gap: 12px;
+}
+.pager-btn {
+display: inline-flex;
+align-items: center;
+gap: 6px;
+padding: 9px 14px;
+border-radius: var(--radius-pill);
+border: 1px solid var(--border-subtle);
+background: var(--bg-surface);
+color: #1A5233;
+font-size: 0.84rem;
+font-weight: 600;
+cursor: pointer;
+user-select: none;
+-webkit-user-select: none;
+transition: border-color 150ms var(--ease-out), background-color 150ms var(--ease-out);
+}
+.pager-btn:hover:not(.is-disabled) {
+border-color: var(--accent);
+background: var(--accent-soft);
+}
+.pager-btn.is-disabled {
+opacity: 0.42;
+cursor: default;
+pointer-events: none;
+}
+.pager-btn svg { width: 15px; height: 15px; }
+.essentials-rail {
+background: var(--bg-rail);
+border: 1px solid var(--border-subtle);
+border-radius: 16px;
+overflow: hidden;
+}
+.rail-section {
+padding: 20px 22px;
+}
+.rail-section + .rail-section {
+border-top: 1px solid var(--border-subtle);
+}
+.rail-heading-row {
+display: flex;
+justify-content: space-between;
+align-items: center;
+gap: 10px;
+margin-bottom: 12px;
+}
+.rail-heading {
+font-size: 0.9375rem;
+font-weight: 700;
+color: #143622;
+}
+.rail-meta {
+font-size: 0.78rem;
+font-weight: 600;
+color: var(--ink-secondary);
+}
+.rail-meta.is-pending { color: var(--pending-ink); }
+.map-zoom-btn {
+display: inline-flex;
+align-items: center;
+gap: 5px;
+padding: 6px 12px;
+border-radius: var(--radius-pill);
+background: var(--bg-surface);
+border: 1px solid var(--border-strong);
+color: #1A5233;
+font-size: 0.75rem;
+font-weight: 600;
+cursor: pointer;
+user-select: none;
+-webkit-user-select: none;
+transition: background-color 150ms var(--ease-out), border-color 150ms var(--ease-out);
+}
+.map-zoom-btn:hover { background: var(--accent-soft); border-color: var(--accent); }
+.map-zoom-btn svg { width: 12px; height: 12px; }
+.loop-svg-wrap {
+position: relative;
+padding: 2px 0;
+}
+.loop-svg {
+display: block;
+width: 100%;
+height: auto;
+border-radius: 12px;
+}
+.map-hotspot {
+position: absolute;
+display: block;
+cursor: pointer;
+border-radius: 10px;
+background: transparent;
+}
+.map-hotspot:focus-visible {
+outline: 2px solid var(--accent);
+}
+.loop-seg-casing {
+fill: none;
+stroke: #FFFFFF;
+stroke-width: 5.5;
+stroke-linecap: round;
+opacity: 0.85;
+}
+.loop-seg {
+fill: none;
+stroke: #8EB89B;
+stroke-width: 2.5;
+stroke-dasharray: 5 4;
+stroke-linecap: round;
+transition: stroke 200ms var(--ease-out), stroke-width 200ms var(--ease-out);
+}
+.loop-road-pill rect {
+fill: rgba(255, 255, 255, 0.92);
+stroke: #C8DEC9;
+stroke-width: 1;
+}
+.loop-road-pill text {
+font-size: 8.8px;
+font-weight: 600;
+fill: #3E5D4A;
+}
+.loop-node-ring {
+fill: rgba(36, 110, 67, 0.14);
+opacity: 0;
+transition: opacity 180ms var(--ease-out);
+}
+.loop-node-dot {
+fill: #5E9272;
+stroke: #FFFFFF;
+stroke-width: 2.2;
+transition: fill 180ms var(--ease-out);
+}
+.loop-node-label {
+font-size: 11px;
+font-weight: 700;
+fill: #1A3C27;
+}
+.loop-node-sub {
+font-size: 8.8px;
+font-weight: 600;
+fill: #4A6957;
+}
+.map-mpv-static {
+opacity: 0;
+transition: opacity 220ms var(--ease-out);
+}
+.loop-caption {
+display: none;
+margin-top: 9px;
+font-size: 0.78rem;
+color: var(--ink-secondary);
+line-height: 1.45;
+}
+.essentials-list {
+list-style: none;
+display: flex;
+flex-direction: column;
+gap: 12px;
+}
+.essential-item {
+display: grid;
+grid-template-columns: 20px minmax(0, 1fr);
+gap: 10px;
+align-items: start;
+}
+.essential-icon { width: 18px; height: 18px; color: var(--accent); margin-top: 2px; }
+.essential-label { display: block; font-size: 0.8125rem; font-weight: 700; color: var(--ink-primary); }
+.essential-value { display: block; margin-top: 2px; font-size: 0.8125rem; color: var(--ink-secondary); line-height: 1.5; }
+.pending-list {
+list-style: none;
+display: flex;
+flex-direction: column;
+gap: 9px;
+}
+.pending-label {
+display: flex;
+align-items: flex-start;
+gap: 10px;
+cursor: pointer;
+font-size: 0.825rem;
+color: var(--ink-primary);
+line-height: 1.48;
+}
+.pending-checkbox {
+appearance: none;
+-webkit-appearance: none;
+width: 20px;
+height: 20px;
+margin-top: 1px;
+border-radius: 5px;
+border: 1.5px solid #8EB198;
+background: var(--bg-surface);
+flex-shrink: 0;
+display: grid;
+place-items: center;
+cursor: pointer;
+transition: background-color 150ms var(--ease-out), border-color 150ms var(--ease-out);
+}
+.pending-checkbox:checked {
+background: var(--accent);
+border-color: var(--accent);
+}
+.pending-checkbox:checked::after {
+content: "";
+width: 9px;
+height: 5px;
+border-left: 2px solid #FFFFFF;
+border-bottom: 2px solid #FFFFFF;
+transform: rotate(-45deg) translate(1px, -1px);
+}
+.pending-checkbox:checked + .pending-text {
+color: var(--ink-muted);
+text-decoration: line-through;
+}
+.css-modal {
+display: none;
+position: fixed;
+inset: 0;
+z-index: 200;
+align-items: center;
+justify-content: center;
+padding: 16px;
+}
+.css-modal-backdrop {
+position: fixed;
+inset: 0;
+background: rgba(18, 40, 27, 0.64);
+cursor: pointer;
+}
+.css-modal-card {
+position: relative;
+z-index: 1;
+width: min(780px, calc(100vw - 28px));
+max-height: calc(100vh - 32px);
+overflow-y: auto;
+border: 1px solid var(--border-strong);
+border-radius: 16px;
+background: var(--bg-surface);
+color: var(--ink-primary);
+box-shadow: 0 20px 50px rgba(18, 40, 27, 0.3);
+}
+.photo-dialog-img {
+display: block;
+width: 100%;
+aspect-ratio: 16 / 10;
+object-fit: cover;
+background-color: var(--bg-chrome);
+}
+.map-dialog-body {
+padding: 16px 18px 8px;
+background: var(--bg-rail);
+}
+.photo-dialog-bar {
+padding: 14px 18px;
+display: flex;
+align-items: center;
+justify-content: space-between;
+gap: 14px;
+}
+.photo-dialog-title { font-size: 0.9375rem; font-weight: 700; color: var(--ink-primary); }
+.photo-dialog-credit { font-size: 0.75rem; color: var(--ink-muted); margin-top: 2px; }
+.photo-dialog-close {
+display: inline-flex;
+align-items: center;
+justify-content: center;
+min-height: 36px;
+padding: 7px 16px;
+border-radius: var(--radius-pill);
+background: var(--accent-soft);
+color: #1A5233;
+font-size: 0.8125rem;
+font-weight: 600;
+white-space: nowrap;
+cursor: pointer;
+}
+.photo-dialog-close:hover { background: var(--accent-soft-hover); }
+#day-r-0:checked ~ .day-switcher-wrap .day-tab-0 {
+background: var(--accent);
+border-color: var(--accent);
+color: var(--ink-on-accent);
+box-shadow: var(--shadow-active);
+}
+#day-r-0:checked ~ .day-switcher-wrap .day-tab-0 .day-tab-top { color: var(--ink-on-accent-soft); }
+#day-r-0:checked ~ .day-switcher-wrap .day-tab-0 .day-tab-route { color: var(--ink-on-accent); }
+#day-r-0:checked ~ .day-switcher-wrap .day-tab-0 .mileage-track { background: rgba(255, 255, 255, 0.24); }
+#day-r-0:checked ~ .day-switcher-wrap .day-tab-0 .mileage-fill { background: var(--ink-on-accent-soft); }
+#day-r-0:checked ~ .workspace .day-view-0 { display: block; }
+#day-r-0:checked ~ .workspace .loop-cap-0,
+#day-r-0:checked ~ .css-modal-map .loop-cap-0 { display: block; }
+#day-r-0:checked ~ .workspace .loop-seg[data-seg="seg-d1"],
+#day-r-0:checked ~ .css-modal-map .loop-seg[data-seg="seg-d1"] {
+stroke: var(--accent);
+stroke-width: 4.2;
+stroke-dasharray: none;
+}
+#day-r-0:checked ~ .workspace .loop-road-pill[data-seg="seg-d1"] rect,
+#day-r-0:checked ~ .css-modal-map .loop-road-pill[data-seg="seg-d1"] rect {
+fill: #246E43;
+stroke: #246E43;
+}
+#day-r-0:checked ~ .workspace .loop-road-pill[data-seg="seg-d1"] text,
+#day-r-0:checked ~ .css-modal-map .loop-road-pill[data-seg="seg-d1"] text {
+fill: #FFFFFF;
+}
+#day-r-0:checked ~ .workspace .loop-node-group[data-node="node-nanning"] .loop-node-ring,
+#day-r-0:checked ~ .css-modal-map .loop-node-group[data-node="node-nanning"] .loop-node-ring { opacity: 1; }
+#day-r-0:checked ~ .workspace .loop-node-group[data-node="node-nanning"] .loop-node-dot,
+#day-r-0:checked ~ .css-modal-map .loop-node-group[data-node="node-nanning"] .loop-node-dot { fill: #246E43; }
+#day-r-0:checked ~ .workspace .loop-node-group[data-node="node-nanning"] .loop-node-label,
+#day-r-0:checked ~ .css-modal-map .loop-node-group[data-node="node-nanning"] .loop-node-label { fill: #134427; }
+#day-r-0:checked ~ .workspace .loop-node-group[data-node="node-nanning"] .loop-node-sub,
+#day-r-0:checked ~ .css-modal-map .loop-node-group[data-node="node-nanning"] .loop-node-sub { fill: #246E43; }
+#day-r-1:checked ~ .day-switcher-wrap .day-tab-1 {
+background: var(--accent);
+border-color: var(--accent);
+color: var(--ink-on-accent);
+box-shadow: var(--shadow-active);
+}
+#day-r-1:checked ~ .day-switcher-wrap .day-tab-1 .day-tab-top { color: var(--ink-on-accent-soft); }
+#day-r-1:checked ~ .day-switcher-wrap .day-tab-1 .day-tab-route { color: var(--ink-on-accent); }
+#day-r-1:checked ~ .day-switcher-wrap .day-tab-1 .mileage-track { background: rgba(255, 255, 255, 0.24); }
+#day-r-1:checked ~ .day-switcher-wrap .day-tab-1 .mileage-fill { background: var(--ink-on-accent-soft); }
+#day-r-1:checked ~ .workspace .day-view-1 { display: block; }
+#day-r-1:checked ~ .workspace .loop-cap-1,
+#day-r-1:checked ~ .css-modal-map .loop-cap-1 { display: block; }
+#day-r-1:checked ~ .workspace .loop-seg[data-seg="seg-d2"],
+#day-r-1:checked ~ .css-modal-map .loop-seg[data-seg="seg-d2"] {
+stroke: var(--accent);
+stroke-width: 4.2;
+stroke-dasharray: none;
+}
+#day-r-1:checked ~ .workspace .loop-road-pill[data-seg="seg-d2"] rect,
+#day-r-1:checked ~ .css-modal-map .loop-road-pill[data-seg="seg-d2"] rect {
+fill: #246E43;
+stroke: #246E43;
+}
+#day-r-1:checked ~ .workspace .loop-road-pill[data-seg="seg-d2"] text,
+#day-r-1:checked ~ .css-modal-map .loop-road-pill[data-seg="seg-d2"] text {
+fill: #FFFFFF;
+}
+#day-r-1:checked ~ .workspace .loop-node-group[data-node="node-mingshi"] .loop-node-ring,
+#day-r-1:checked ~ .css-modal-map .loop-node-group[data-node="node-mingshi"] .loop-node-ring { opacity: 1; }
+#day-r-1:checked ~ .workspace .loop-node-group[data-node="node-mingshi"] .loop-node-dot,
+#day-r-1:checked ~ .css-modal-map .loop-node-group[data-node="node-mingshi"] .loop-node-dot { fill: #246E43; }
+#day-r-1:checked ~ .workspace .loop-node-group[data-node="node-mingshi"] .loop-node-label,
+#day-r-1:checked ~ .css-modal-map .loop-node-group[data-node="node-mingshi"] .loop-node-label { fill: #134427; }
+#day-r-1:checked ~ .workspace .loop-node-group[data-node="node-mingshi"] .loop-node-sub,
+#day-r-1:checked ~ .css-modal-map .loop-node-group[data-node="node-mingshi"] .loop-node-sub { fill: #246E43; }
+#day-r-1:checked ~ .workspace .map-mpv-d2, #day-r-1:checked ~ .css-modal-map .map-mpv-d2 { opacity: 1; }
+#day-r-2:checked ~ .day-switcher-wrap .day-tab-2 {
+background: var(--accent);
+border-color: var(--accent);
+color: var(--ink-on-accent);
+box-shadow: var(--shadow-active);
+}
+#day-r-2:checked ~ .day-switcher-wrap .day-tab-2 .day-tab-top { color: var(--ink-on-accent-soft); }
+#day-r-2:checked ~ .day-switcher-wrap .day-tab-2 .day-tab-route { color: var(--ink-on-accent); }
+#day-r-2:checked ~ .day-switcher-wrap .day-tab-2 .mileage-track { background: rgba(255, 255, 255, 0.24); }
+#day-r-2:checked ~ .day-switcher-wrap .day-tab-2 .mileage-fill { background: var(--ink-on-accent-soft); }
+#day-r-2:checked ~ .workspace .day-view-2 { display: block; }
+#day-r-2:checked ~ .workspace .loop-cap-2,
+#day-r-2:checked ~ .css-modal-map .loop-cap-2 { display: block; }
+#day-r-2:checked ~ .workspace .loop-seg[data-seg="seg-d3"],
+#day-r-2:checked ~ .css-modal-map .loop-seg[data-seg="seg-d3"] {
+stroke: var(--accent);
+stroke-width: 4.2;
+stroke-dasharray: none;
+}
+#day-r-2:checked ~ .workspace .loop-road-pill[data-seg="seg-d3"] rect,
+#day-r-2:checked ~ .css-modal-map .loop-road-pill[data-seg="seg-d3"] rect {
+fill: #246E43;
+stroke: #246E43;
+}
+#day-r-2:checked ~ .workspace .loop-road-pill[data-seg="seg-d3"] text,
+#day-r-2:checked ~ .css-modal-map .loop-road-pill[data-seg="seg-d3"] text {
+fill: #FFFFFF;
+}
+#day-r-2:checked ~ .workspace .loop-node-group[data-node="node-detian"] .loop-node-ring,
+#day-r-2:checked ~ .css-modal-map .loop-node-group[data-node="node-detian"] .loop-node-ring { opacity: 1; }
+#day-r-2:checked ~ .workspace .loop-node-group[data-node="node-detian"] .loop-node-dot,
+#day-r-2:checked ~ .css-modal-map .loop-node-group[data-node="node-detian"] .loop-node-dot { fill: #246E43; }
+#day-r-2:checked ~ .workspace .loop-node-group[data-node="node-detian"] .loop-node-label,
+#day-r-2:checked ~ .css-modal-map .loop-node-group[data-node="node-detian"] .loop-node-label { fill: #134427; }
+#day-r-2:checked ~ .workspace .loop-node-group[data-node="node-detian"] .loop-node-sub,
+#day-r-2:checked ~ .css-modal-map .loop-node-group[data-node="node-detian"] .loop-node-sub { fill: #246E43; }
+#day-r-2:checked ~ .workspace .map-mpv-d3, #day-r-2:checked ~ .css-modal-map .map-mpv-d3 { opacity: 1; }
+#day-r-3:checked ~ .day-switcher-wrap .day-tab-3 {
+background: var(--accent);
+border-color: var(--accent);
+color: var(--ink-on-accent);
+box-shadow: var(--shadow-active);
+}
+#day-r-3:checked ~ .day-switcher-wrap .day-tab-3 .day-tab-top { color: var(--ink-on-accent-soft); }
+#day-r-3:checked ~ .day-switcher-wrap .day-tab-3 .day-tab-route { color: var(--ink-on-accent); }
+#day-r-3:checked ~ .day-switcher-wrap .day-tab-3 .mileage-track { background: rgba(255, 255, 255, 0.24); }
+#day-r-3:checked ~ .day-switcher-wrap .day-tab-3 .mileage-fill { background: var(--ink-on-accent-soft); }
+#day-r-3:checked ~ .workspace .day-view-3 { display: block; }
+#day-r-3:checked ~ .workspace .loop-cap-3,
+#day-r-3:checked ~ .css-modal-map .loop-cap-3 { display: block; }
+#day-r-3:checked ~ .workspace .loop-seg[data-seg="seg-d4"],
+#day-r-3:checked ~ .css-modal-map .loop-seg[data-seg="seg-d4"] {
+stroke: var(--accent);
+stroke-width: 4.2;
+stroke-dasharray: none;
+}
+#day-r-3:checked ~ .workspace .loop-road-pill[data-seg="seg-d4"] rect,
+#day-r-3:checked ~ .css-modal-map .loop-road-pill[data-seg="seg-d4"] rect {
+fill: #246E43;
+stroke: #246E43;
+}
+#day-r-3:checked ~ .workspace .loop-road-pill[data-seg="seg-d4"] text,
+#day-r-3:checked ~ .css-modal-map .loop-road-pill[data-seg="seg-d4"] text {
+fill: #FFFFFF;
+}
+#day-r-3:checked ~ .workspace .loop-node-group[data-node="node-jingxi"] .loop-node-ring,
+#day-r-3:checked ~ .css-modal-map .loop-node-group[data-node="node-jingxi"] .loop-node-ring { opacity: 1; }
+#day-r-3:checked ~ .workspace .loop-node-group[data-node="node-jingxi"] .loop-node-dot,
+#day-r-3:checked ~ .css-modal-map .loop-node-group[data-node="node-jingxi"] .loop-node-dot { fill: #246E43; }
+#day-r-3:checked ~ .workspace .loop-node-group[data-node="node-jingxi"] .loop-node-label,
+#day-r-3:checked ~ .css-modal-map .loop-node-group[data-node="node-jingxi"] .loop-node-label { fill: #134427; }
+#day-r-3:checked ~ .workspace .loop-node-group[data-node="node-jingxi"] .loop-node-sub,
+#day-r-3:checked ~ .css-modal-map .loop-node-group[data-node="node-jingxi"] .loop-node-sub { fill: #246E43; }
+#day-r-3:checked ~ .workspace .map-mpv-d4, #day-r-3:checked ~ .css-modal-map .map-mpv-d4 { opacity: 1; }
+#day-r-4:checked ~ .day-switcher-wrap .day-tab-4 {
+background: var(--accent);
+border-color: var(--accent);
+color: var(--ink-on-accent);
+box-shadow: var(--shadow-active);
+}
+#day-r-4:checked ~ .day-switcher-wrap .day-tab-4 .day-tab-top { color: var(--ink-on-accent-soft); }
+#day-r-4:checked ~ .day-switcher-wrap .day-tab-4 .day-tab-route { color: var(--ink-on-accent); }
+#day-r-4:checked ~ .day-switcher-wrap .day-tab-4 .mileage-track { background: rgba(255, 255, 255, 0.24); }
+#day-r-4:checked ~ .day-switcher-wrap .day-tab-4 .mileage-fill { background: var(--ink-on-accent-soft); }
+#day-r-4:checked ~ .workspace .day-view-4 { display: block; }
+#day-r-4:checked ~ .workspace .loop-cap-4,
+#day-r-4:checked ~ .css-modal-map .loop-cap-4 { display: block; }
+#day-r-4:checked ~ .workspace .loop-seg[data-seg="seg-d5"],
+#day-r-4:checked ~ .css-modal-map .loop-seg[data-seg="seg-d5"] {
+stroke: var(--accent);
+stroke-width: 4.2;
+stroke-dasharray: none;
+}
+#day-r-4:checked ~ .workspace .loop-road-pill[data-seg="seg-d5"] rect,
+#day-r-4:checked ~ .css-modal-map .loop-road-pill[data-seg="seg-d5"] rect {
+fill: #246E43;
+stroke: #246E43;
+}
+#day-r-4:checked ~ .workspace .loop-road-pill[data-seg="seg-d5"] text,
+#day-r-4:checked ~ .css-modal-map .loop-road-pill[data-seg="seg-d5"] text {
+fill: #FFFFFF;
+}
+#day-r-4:checked ~ .workspace .loop-node-group[data-node="node-airport"] .loop-node-ring,
+#day-r-4:checked ~ .css-modal-map .loop-node-group[data-node="node-airport"] .loop-node-ring { opacity: 1; }
+#day-r-4:checked ~ .workspace .loop-node-group[data-node="node-airport"] .loop-node-dot,
+#day-r-4:checked ~ .css-modal-map .loop-node-group[data-node="node-airport"] .loop-node-dot { fill: #246E43; }
+#day-r-4:checked ~ .workspace .loop-node-group[data-node="node-airport"] .loop-node-label,
+#day-r-4:checked ~ .css-modal-map .loop-node-group[data-node="node-airport"] .loop-node-label { fill: #134427; }
+#day-r-4:checked ~ .workspace .loop-node-group[data-node="node-airport"] .loop-node-sub,
+#day-r-4:checked ~ .css-modal-map .loop-node-group[data-node="node-airport"] .loop-node-sub { fill: #246E43; }
+#day-r-4:checked ~ .workspace .map-mpv-d5, #day-r-4:checked ~ .css-modal-map .map-mpv-d5 { opacity: 1; }
+#modal-map:checked ~ .css-modal-map { display: flex; }
+#modal-photo-qingxiu:checked ~ .css-modal-photo-qingxiu { display: flex; }
+#modal-photo-sanjie:checked ~ .css-modal-photo-sanjie { display: flex; }
+#modal-photo-hena:checked ~ .css-modal-photo-hena { display: flex; }
+#modal-photo-mingshi:checked ~ .css-modal-photo-mingshi { display: flex; }
+#modal-photo-detian:checked ~ .css-modal-photo-detian { display: flex; }
+#modal-photo-border:checked ~ .css-modal-photo-border { display: flex; }
+#modal-photo-equan:checked ~ .css-modal-photo-equan { display: flex; }
+#modal-photo-quyang:checked ~ .css-modal-photo-quyang { display: flex; }
+@media (max-width: 1080px) {
+.topbar-inner,
+.day-switcher-wrap,
+.workspace {
+padding-left: 24px;
+padding-right: 24px;
+}
+.workspace {
+grid-template-columns: minmax(0, 1fr);
+gap: 24px;
+}
+.essentials-rail {
+display: grid;
+grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.rail-section:first-child { grid-column: 1 / -1; }
+.rail-section:nth-child(3) { border-left: 1px solid var(--border-subtle); }
+}
+@media (max-width: 720px) {
+.topbar-inner { padding: 10px 16px; gap: 6px; }
+.brand-group { gap: 8px; flex-wrap: nowrap; }
+.brand-title { font-size: 1rem; }
+.status-pill { font-size: 0.75rem; padding: 2px 8px; }
+.trip-meta { gap: 4px 12px; font-size: 0.75rem; }
+.trip-meta-route { display: none; }
+.day-switcher-wrap { padding: 10px 0 4px; }
+.day-strip {
+display: flex;
+overflow-x: auto;
+-webkit-overflow-scrolling: touch;
+scroll-snap-type: x proximity;
+padding: 0 16px 6px;
+gap: 10px;
+}
+.day-tab {
+flex: 0 0 198px;
+scroll-snap-align: start;
+padding: 10px 13px;
+}
+.workspace { padding: 8px 16px 36px; gap: 20px; }
+.day-header { padding-top: 2px; padding-bottom: 10px; margin-bottom: 12px; gap: 8px; }
+.day-title { font-size: 1.125rem; }
+.day-span { margin-top: 4px; font-size: 0.8rem; }
+.day-total-badge { font-size: 0.78rem; padding: 5px 11px; }
+.toggle-all-btn { font-size: 0.75rem; padding: 5px 10px; }
+.leg-main {
+padding: 13px 14px 11px;
+grid-template-columns: minmax(0, 1fr);
+gap: 8px;
+}
+.leg-time-col {
+flex-direction: row;
+align-items: center;
+justify-content: space-between;
+width: 100%;
+}
+.leg-media-row {
+grid-template-columns: 112px minmax(0, 1fr);
+gap: 10px;
+}
+.spot-thumb-badge { display: none; }
+.leg-actions-col {
+flex-direction: row;
+align-items: center;
+justify-content: space-between;
+width: 100%;
+padding-top: 8px;
+border-top: 1px solid #EEF4EE;
+min-width: 0;
+}
+.leg-distance { text-align: left; }
+.leg-distance span { display: inline; margin-left: 6px; }
+.map-btn {
+min-height: 40px;
+padding: 8px 14px;
+font-size: 0.8125rem;
+}
+.leg-more-trigger {
+padding: 10px 14px;
+min-height: 42px;
+}
+.leg-details { padding: 12px 14px 14px; }
+.detail-grid { grid-template-columns: minmax(0, 1fr); gap: 10px; }
+.pager-btn {
+padding: 9px 12px;
+min-height: 40px;
+font-size: 0.78rem;
+white-space: nowrap;
+}
+.essentials-rail { display: block; }
+.rail-section:nth-child(3) { border-left: none; }
+.rail-section { padding: 16px; }
+}
+@media (prefers-reduced-motion: reduce) {
+*, *::before, *::after {
+transition-duration: 0.01ms !important;
+animation-duration: 0.01ms !important;
+scroll-behavior: auto !important;
+}
+}
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">跳至当日行程</a>
+
+  <div class="page-root">
+    <input class="sr-radio" hidden type="radio" name="trip-day" id="day-r-0" checked>
+    <input class="sr-radio" hidden type="radio" name="trip-day" id="day-r-1">
+    <input class="sr-radio" hidden type="radio" name="trip-day" id="day-r-2">
+    <input class="sr-radio" hidden type="radio" name="trip-day" id="day-r-3">
+    <input class="sr-radio" hidden type="radio" name="trip-day" id="day-r-4">
+    <input class="sr-radio modal-chk" hidden type="checkbox" id="modal-map">
+    <input class="sr-radio modal-chk" hidden type="checkbox" id="modal-photo-qingxiu">
+    <input class="sr-radio modal-chk" hidden type="checkbox" id="modal-photo-sanjie">
+    <input class="sr-radio modal-chk" hidden type="checkbox" id="modal-photo-hena">
+    <input class="sr-radio modal-chk" hidden type="checkbox" id="modal-photo-mingshi">
+    <input class="sr-radio modal-chk" hidden type="checkbox" id="modal-photo-detian">
+    <input class="sr-radio modal-chk" hidden type="checkbox" id="modal-photo-border">
+    <input class="sr-radio modal-chk" hidden type="checkbox" id="modal-photo-equan">
+    <input class="sr-radio modal-chk" hidden type="checkbox" id="modal-photo-quyang">
+
+    <header class="topbar">
+      <div class="topbar-inner">
+        <div class="brand-group">
+          <h1 class="brand-title">广西崇左靖西 · 5日宽松自驾行程</h1>
+          <span class="status-pill">暂定草案</span>
+        </div>
+        <div class="trip-meta" aria-label="行程概览"><span class="trip-meta-item"><span>日期</span><strong>2027.02.10 – 02.14</strong></span><span class="trip-meta-item"><span>出行</span><strong>6人 · D2–D5 7座MPV</strong></span><span class="trip-meta-item trip-meta-route"><span>路线</span><strong>南宁 → 明仕连住2晚 → 靖西 → 南宁</strong></span><span class="trip-meta-item"><span>总车程</span><strong>约 690 km</strong></span></div>
+      </div>
+    </header>
+
+    <nav class="day-switcher-wrap" aria-label="5日行程切换">
+      <div class="day-strip"><label class="day-tab day-tab-0" for="day-r-0" tabindex="0" data-day-index="0">
+      <span class="day-tab-top"><span>D1 · 02.10 周三</span><span>暂不提车</span></span>
+      <span class="day-tab-route">南宁落地 · 市区过夜</span>
+      <span class="mileage-track" aria-hidden="true"><span class="mileage-fill" style="width:10%"></span></span>
+    </label>
+<label class="day-tab day-tab-1" for="day-r-1" tabindex="0" data-day-index="1">
+      <span class="day-tab-top"><span>D2 · 02.11 周四</span><span>215 km</span></span>
+      <span class="day-tab-route">南宁提车 → 明仕连住</span>
+      <span class="mileage-track" aria-hidden="true"><span class="mileage-fill" style="width:88%"></span></span>
+    </label>
+<label class="day-tab day-tab-2" for="day-r-2" tabindex="0" data-day-index="2">
+      <span class="day-tab-top"><span>D3 · 02.12 周五</span><span>80 km</span></span>
+      <span class="day-tab-route">享酒店 ⇄ 德天瀑布</span>
+      <span class="mileage-track" aria-hidden="true"><span class="mileage-fill" style="width:33%"></span></span>
+    </label>
+<label class="day-tab day-tab-3" for="day-r-3" tabindex="0" data-day-index="3">
+      <span class="day-tab-top"><span>D4 · 02.13 周六</span><span>150 km</span></span>
+      <span class="day-tab-route">明仕退房 → 靖西渠洋湖/鹅泉</span>
+      <span class="mileage-track" aria-hidden="true"><span class="mileage-fill" style="width:61%"></span></span>
+    </label>
+<label class="day-tab day-tab-4" for="day-r-4" tabindex="0" data-day-index="4">
+      <span class="day-tab-top"><span>D5 · 02.14 周日</span><span>245 km</span></span>
+      <span class="day-tab-route">靖西 → 南宁机场还车</span>
+      <span class="mileage-track" aria-hidden="true"><span class="mileage-fill" style="width:100%"></span></span>
+    </label></div>
+    </nav>
+
+    <div class="workspace">
+      <main id="main-content">
+        <div class="day-view day-view-0" data-day-view="0">
+      <div class="day-header">
+        <div>
+          <h2 class="day-title">D1 · 南宁落地进城入住 → 青秀山与三街两巷轻松逛吃</h2>
+          <p class="day-span">2027年2月10日（周三） · 南宁吴圩机场约车进城 → 市区酒店 → 青秀山 / 三街两巷 · 首晚宿南宁，D2 再提车更省心</p>
+        </div>
+        <div class="day-header-actions">
+          <span class="day-total-badge">暂不提车 · 机场约车约 45m</span>
+          <button type="button" class="toggle-all-btn" data-toggle-all="0">展开全部详情</button>
+        </div>
+      </div>
+      <section class="leg-list" aria-label="D1 路段与节点"><article class="leg-card">
+          <div class="leg-main">
+            <div class="leg-time-col">
+              <time class="leg-time">14:00</time>
+              <span class="leg-status">暂定</span>
+            </div>
+            <div class="leg-body">
+              <h3 class="leg-heading">南宁吴圩国际机场集合 · 约车直达市区酒店（暂不提车）</h3>
+              <p class="leg-summary">第一晚住南宁无需提前提车，全员落地后直接打 2 台网约车或预约 1 台 7 座接机直奔市区酒店（青秀区 / 朝阳广场片区），省掉一天 MPV 租车费和老城区找车位烦恼。</p>
+            </div>
+            <div class="leg-actions-col">
+              <div class="leg-distance">约车 35 km<span>约 45m</span></div>
+              <div class="map-actions">
+                <a class="map-btn map-btn-primary" href="https://uri.amap.com/search?keyword=%E5%8D%97%E5%AE%81%E5%90%B4%E5%9C%A9%E5%9B%BD%E9%99%85%E6%9C%BA%E5%9C%BAT2%E8%88%AA%E7%AB%99%E6%A5%BC&callnative=1" rel="noopener noreferrer" aria-label="在高德地图中导航至南宁吴圩国际机场T2航站楼"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg><span>高德</span></a>
+                <a class="map-btn map-btn-secondary" href="https://api.map.baidu.com/geocoder?address=%E5%8D%97%E5%AE%81%E5%90%B4%E5%9C%A9%E5%9B%BD%E9%99%85%E6%9C%BA%E5%9C%BAT2%E8%88%AA%E7%AB%99%E6%A5%BC&output=html&src=guangxi_trip" rel="noopener noreferrer" aria-label="在百度地图中查看南宁吴圩国际机场T2航站楼">百度</a>
+              </div>
+            </div>
+          </div>
+          <details class="leg-more" open>
+            <summary class="leg-more-trigger">
+              <span class="leg-more-label-open">查看实用详情与贴士</span>
+              <span class="leg-more-label-close">收起实用详情</span>
+              <svg class="leg-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </summary>
+            <div class="leg-details">
+              <dl class="detail-grid"><div class="detail-item"><dt>航班时刻</dt><dd>待确认（暂按午后落地排程）</dd></div><div class="detail-item"><dt>市内交通</dt><dd>2台网约车 / 预约7座接机直达酒店</dd></div><div class="detail-item"><dt>住宿建议</dt><dd>青秀区或三街两巷周边 3 间房（待定）</dd></div></dl>
+              <div class="detail-footer">
+                <p class="detail-tip">先确认 D2 早上租车门店（或送车上门）就在酒店附近，第二天退房后直接装行李上高速最顺滑。</p>
+                <button type="button" class="copy-place-btn" data-copy-place="南宁吴圩国际机场T2航站楼"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg><span>复制地名</span></button>
+              </div>
+            </div>
+          </details>
+        </article>
+<article class="leg-card">
+          <div class="leg-main">
+            <div class="leg-time-col">
+              <time class="leg-time">16:30</time>
+              <span class="leg-status">暂定</span>
+            </div>
+            <div class="leg-body">
+              <h3 class="leg-heading">青秀山风景区 · 观光车轻松绿肺漫步</h3>
+              <div class="leg-media-row">
+              <label class="spot-thumb-btn" for="modal-photo-qingxiu" tabindex="0" aria-label="查看大图：南宁青秀山 · 龙象塔与亚热带绿林晨景">
+                <img class="spot-thumb-img" src="images/spot-01.jpg" alt="南宁青秀山 · 龙象塔与亚热带绿林晨景" width="760" height="475">
+                <span class="spot-thumb-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg><span>大图</span></span>
+              </label>
+              <p class="leg-summary">南宁标志性生态景区，2 月绿意浓郁、气温舒适。打车直达西门或北门后乘园内观光车轻松打卡荫生植物园、东盟友谊长廊与龙象塔，不费体力。</p>
+            </div>
+            </div>
+            <div class="leg-actions-col">
+              <div class="leg-distance">市内打车<span>游玩约 2h</span></div>
+              <div class="map-actions">
+                <a class="map-btn map-btn-primary" href="https://uri.amap.com/search?keyword=%E5%8D%97%E5%AE%81%E9%9D%92%E7%A7%80%E5%B1%B1%E9%A3%8E%E6%99%AF%E5%8C%BA&callnative=1" rel="noopener noreferrer" aria-label="在高德地图中导航至南宁青秀山风景区"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg><span>高德</span></a>
+                <a class="map-btn map-btn-secondary" href="https://api.map.baidu.com/geocoder?address=%E5%8D%97%E5%AE%81%E9%9D%92%E7%A7%80%E5%B1%B1%E9%A3%8E%E6%99%AF%E5%8C%BA&output=html&src=guangxi_trip" rel="noopener noreferrer" aria-label="在百度地图中查看南宁青秀山风景区">百度</a>
+              </div>
+            </div>
+          </div>
+          <details class="leg-more">
+            <summary class="leg-more-trigger">
+              <span class="leg-more-label-open">查看实用详情与贴士</span>
+              <span class="leg-more-label-close">收起实用详情</span>
+              <svg class="leg-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </summary>
+            <div class="leg-details">
+              <dl class="detail-grid"><div class="detail-item"><dt>入园方式</dt><dd>西门/北门进，园内坐电瓶观光车最省力</dd></div><div class="detail-item"><dt>亮点区域</dt><dd>荫生植物园 / 龙象塔 / 东盟友谊园</dd></div><div class="detail-item"><dt>弹性空间</dt><dd>如航班较晚可跳过，直接逛夜市吃晚餐</dd></div></dl>
+              <div class="detail-footer">
+                <p class="detail-tip">首日以松弛热身为主，不用刷完所有山头，挑 1–2 个平缓片区散步拍照即可。</p>
+                <button type="button" class="copy-place-btn" data-copy-place="南宁青秀山风景区"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg><span>复制地名</span></button>
+              </div>
+            </div>
+          </details>
+        </article>
+<article class="leg-card">
+          <div class="leg-main">
+            <div class="leg-time-col">
+              <time class="leg-time">19:00</time>
+              <span class="leg-status">暂定</span>
+            </div>
+            <div class="leg-body">
+              <h3 class="leg-heading">三街两巷夜游 · 南宁老友粉 / 柠檬鸭 6人聚餐</h3>
+              <div class="leg-media-row">
+              <label class="spot-thumb-btn" for="modal-photo-sanjie" tabindex="0" aria-label="查看大图：南宁三街两巷 · 岭南骑楼青砖夜色">
+                <img class="spot-thumb-img" src="images/spot-02.jpg" alt="南宁三街两巷 · 岭南骑楼青砖夜色" width="760" height="475">
+                <span class="spot-thumb-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg><span>大图</span></span>
+              </label>
+              <p class="leg-summary">傍晚漫步青砖骑楼的“三街两巷”历史街区，晚间 6 人围桌品尝南宁柠檬鸭、老友粉，或顺路去平西 / 琅西夜市打卡酸嘢与烧烤。</p>
+            </div>
+            </div>
+            <div class="leg-actions-col">
+              <div class="leg-distance">市内短途<span>约 15m</span></div>
+              <div class="map-actions">
+                <a class="map-btn map-btn-primary" href="https://uri.amap.com/search?keyword=%E5%8D%97%E5%AE%81%E4%B8%89%E8%A1%97%E4%B8%A4%E5%B7%B7%E5%8E%86%E5%8F%B2%E6%96%87%E5%8C%96%E8%A1%97%E5%8C%BA&callnative=1" rel="noopener noreferrer" aria-label="在高德地图中导航至南宁三街两巷历史文化街区"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg><span>高德</span></a>
+                <a class="map-btn map-btn-secondary" href="https://api.map.baidu.com/geocoder?address=%E5%8D%97%E5%AE%81%E4%B8%89%E8%A1%97%E4%B8%A4%E5%B7%B7%E5%8E%86%E5%8F%B2%E6%96%87%E5%8C%96%E8%A1%97%E5%8C%BA&output=html&src=guangxi_trip" rel="noopener noreferrer" aria-label="在百度地图中查看南宁三街两巷历史文化街区">百度</a>
+              </div>
+            </div>
+          </div>
+          <details class="leg-more">
+            <summary class="leg-more-trigger">
+              <span class="leg-more-label-open">查看实用详情与贴士</span>
+              <span class="leg-more-label-close">收起实用详情</span>
+              <svg class="leg-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </summary>
+            <div class="leg-details">
+              <dl class="detail-grid"><div class="detail-item"><dt>风味推荐</dt><dd>高峰柠檬鸭 / 老友粉 / 酸嘢与糖水</dd></div><div class="detail-item"><dt>顺路采购</dt><dd>在市区超市备好次日车上饮水与零食</dd></div><div class="detail-item"><dt>行前提醒</dt><dd>下载高德广西离线地图，确认全员实体身份证</dd></div></dl>
+              <div class="detail-footer">
+                <p class="detail-tip">因为今天没开车，晚饭可以放心放松小酌，也完全不用操心老城区晚间拥堵和停车。</p>
+                <button type="button" class="copy-place-btn" data-copy-place="南宁三街两巷历史文化街区"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg><span>复制地名</span></button>
+              </div>
+            </div>
+          </details>
+        </article></section>
+      <nav class="day-footer-nav" aria-label="前一日与后一日"><span class="pager-btn is-disabled" aria-disabled="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg><span>已是第一天</span></span><label class="pager-btn" for="day-r-1" tabindex="0"><span>D2 南宁提车 → 明仕连住</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg></label></nav>
+    </div>
+<div class="day-view day-view-1" data-day-view="1">
+      <div class="day-header">
+        <div>
+          <h2 class="day-title">D2 · 南宁市区提 7座MPV → 合那高速 → 入住大新明仕好酒店（第1晚）</h2>
+          <p class="day-span">2027年2月11日（周四） · 南宁市区取车 → G7211 南友高速 → S60 合那高速峰林段 → 大新明仕田园 · 连住 2 晚不搬行李</p>
+        </div>
+        <div class="day-header-actions">
+          <span class="day-total-badge">215 km · 约 3h 00m</span>
+          <button type="button" class="toggle-all-btn" data-toggle-all="1">展开全部详情</button>
+        </div>
+      </div>
+      <section class="leg-list" aria-label="D2 路段与节点"><article class="leg-card">
+          <div class="leg-main">
+            <div class="leg-time-col">
+              <time class="leg-time">09:00</time>
+              <span class="leg-status">暂定</span>
+            </div>
+            <div class="leg-body">
+              <h3 class="leg-heading">南宁市区门店取车（或送车上门）· 1台 7座MPV 验车装行李</h3>
+              <p class="leg-summary">早餐后在南宁市区办理 1 台大空间 7 座商务 MPV 取车（如别克 GL8 / 塞纳 / 腾势 D9），约定 4 天异店还车（D5 南宁吴圩机场还车），核对 6 人行李箱摆放并环车拍照。</p>
+            </div>
+            <div class="leg-actions-col">
+              <div class="leg-distance">起点 · 0 km<span>约 35m</span></div>
+              <div class="map-actions">
+                <a class="map-btn map-btn-primary" href="https://uri.amap.com/search?keyword=%E5%8D%97%E5%AE%81%E5%B8%82%E9%9D%92%E7%A7%80%E5%8C%BA&callnative=1" rel="noopener noreferrer" aria-label="在高德地图中导航至南宁市青秀区"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg><span>高德</span></a>
+                <a class="map-btn map-btn-secondary" href="https://api.map.baidu.com/geocoder?address=%E5%8D%97%E5%AE%81%E5%B8%82%E9%9D%92%E7%A7%80%E5%8C%BA&output=html&src=guangxi_trip" rel="noopener noreferrer" aria-label="在百度地图中查看南宁市青秀区">百度</a>
+              </div>
+            </div>
+          </div>
+          <details class="leg-more" open>
+            <summary class="leg-more-trigger">
+              <span class="leg-more-label-open">查看实用详情与贴士</span>
+              <span class="leg-more-label-close">收起实用详情</span>
+              <svg class="leg-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </summary>
+            <div class="leg-details">
+              <dl class="detail-grid"><div class="detail-item"><dt>用车周期</dt><dd>D2 早市区取车 → D5 午吴圩机场还车（4天）</dd></div><div class="detail-item"><dt>座舱行李</dt><dd>6人坐（留1空座放背包），建议20–22寸箱</dd></div><div class="detail-item"><dt>主驾登记</dt><dd>合同登记 2 位以上轮换主驾</dd></div></dl>
+              <div class="detail-footer">
+                <p class="detail-tip">提前跟租车平台选好“市区取 + 机场还”，既不用折返机场提车，D5 返程还能直接开进机场还车。</p>
+                <button type="button" class="copy-place-btn" data-copy-place="南宁市青秀区"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg><span>复制地名</span></button>
+              </div>
+            </div>
+          </details>
+        </article>
+<article class="leg-card">
+          <div class="leg-main">
+            <div class="leg-time-col">
+              <time class="leg-time">09:45</time>
+              <span class="leg-status">暂定</span>
+            </div>
+            <div class="leg-body">
+              <h3 class="leg-heading">南宁出发 → 崇左午餐 → 合那高速喀斯特峰林段</h3>
+              <div class="leg-media-row">
+              <label class="spot-thumb-btn" for="modal-photo-hena" tabindex="0" aria-label="查看大图：合那高速 · 崇左至大新喀斯特峰林高架段">
+                <img class="spot-thumb-img" src="images/spot-03.jpg" alt="合那高速 · 崇左至大新喀斯特峰林高架段" width="760" height="475">
+                <span class="spot-thumb-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg><span>大图</span></span>
+              </label>
+              <p class="leg-summary">走南友高速至崇左市区轻松吃个早午饭（或扶绥服务区短休），随后驶入“最美高速” S60 合那高速大新段，喀斯特峰林连绵相伴、开起来极舒服。</p>
+            </div>
+            </div>
+            <div class="leg-actions-col">
+              <div class="leg-distance">195 km<span>约 2h 35m</span></div>
+              <div class="map-actions">
+                <a class="map-btn map-btn-primary" href="https://uri.amap.com/search?keyword=%E5%90%88%E9%82%A3%E9%AB%98%E9%80%9F%E5%A4%A7%E6%96%B0%E6%9C%8D%E5%8A%A1%E5%8C%BA&callnative=1" rel="noopener noreferrer" aria-label="在高德地图中导航至合那高速大新服务区"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg><span>高德</span></a>
+                <a class="map-btn map-btn-secondary" href="https://api.map.baidu.com/geocoder?address=%E5%90%88%E9%82%A3%E9%AB%98%E9%80%9F%E5%A4%A7%E6%96%B0%E6%9C%8D%E5%8A%A1%E5%8C%BA&output=html&src=guangxi_trip" rel="noopener noreferrer" aria-label="在百度地图中查看合那高速大新服务区">百度</a>
+              </div>
+            </div>
+          </div>
+          <details class="leg-more">
+            <summary class="leg-more-trigger">
+              <span class="leg-more-label-open">查看实用详情与贴士</span>
+              <span class="leg-more-label-close">收起实用详情</span>
+              <svg class="leg-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </summary>
+            <div class="leg-details">
+              <dl class="detail-grid"><div class="detail-item"><dt>推荐路线</dt><dd>G7211 南友高速转 S60 合那高速</dd></div><div class="detail-item"><dt>中途休整</dt><dd>崇左市区顺路午餐 + 轮换一次主驾</dd></div><div class="detail-item"><dt>安全提醒</dt><dd>高速峰林美景仅在服务区停靠欣赏</dd></div></dl>
+              <div class="detail-footer">
+                <p class="detail-tip">合那高速路面宽平，非常适合 7 座商务 MPV 巡航，第二排独立座椅长途乘坐也很松弛。</p>
+                <button type="button" class="copy-place-btn" data-copy-place="合那高速大新服务区"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg><span>复制地名</span></button>
+              </div>
+            </div>
+          </details>
+        </article>
+<article class="leg-card">
+          <div class="leg-main">
+            <div class="leg-time-col">
+              <time class="leg-time">14:30</time>
+              <span class="leg-status">暂定</span>
+            </div>
+            <div class="leg-body">
+              <h3 class="leg-heading">大新明仕田园 · 竹筏漂流或沿河绿道慢骑</h3>
+              <div class="leg-media-row">
+              <label class="spot-thumb-btn" for="modal-photo-mingshi" tabindex="0" aria-label="查看大图：大新明仕田园 · 碧水峰林与竹筏风光">
+                <img class="spot-thumb-img" src="images/spot-04.jpg" alt="大新明仕田园 · 碧水峰林与竹筏风光" width="760" height="475">
+                <span class="spot-thumb-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg><span>大图</span></span>
+              </label>
+              <p class="leg-summary">抵达喀斯特河谷深处的明仕田园，6 人可乘竹筏顺明仕河漂流，或租电瓶车沿稻田绿道吹风拍照；如酒店就在河畔，也可先办入住再轻装慢逛。</p>
+            </div>
+            </div>
+            <div class="leg-actions-col">
+              <div class="leg-distance">20 km<span>游玩约 2.5h</span></div>
+              <div class="map-actions">
+                <a class="map-btn map-btn-primary" href="https://uri.amap.com/search?keyword=%E5%A4%A7%E6%96%B0%E6%98%8E%E4%BB%95%E7%94%B0%E5%9B%AD%E6%99%AF%E5%8C%BA&callnative=1" rel="noopener noreferrer" aria-label="在高德地图中导航至大新明仕田园景区"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg><span>高德</span></a>
+                <a class="map-btn map-btn-secondary" href="https://api.map.baidu.com/geocoder?address=%E5%A4%A7%E6%96%B0%E6%98%8E%E4%BB%95%E7%94%B0%E5%9B%AD%E6%99%AF%E5%8C%BA&output=html&src=guangxi_trip" rel="noopener noreferrer" aria-label="在百度地图中查看大新明仕田园景区">百度</a>
+              </div>
+            </div>
+          </div>
+          <details class="leg-more">
+            <summary class="leg-more-trigger">
+              <span class="leg-more-label-open">查看实用详情与贴士</span>
+              <span class="leg-more-label-close">收起实用详情</span>
+              <svg class="leg-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </summary>
+            <div class="leg-details">
+              <dl class="detail-grid"><div class="detail-item"><dt>体验方式</dt><dd>明仕河竹筏 / 稻田绿道电瓶车漫游</dd></div><div class="detail-item"><dt>光影时段</dt><dd>15:30 后午后斜阳洒在峰林水面最温柔</dd></div><div class="detail-item"><dt>天气备物</dt><dd>2 月河谷傍晚微凉，备一件薄防风外套</dd></div></dl>
+              <div class="detail-footer">
+                <p class="detail-tip">建议 D2–D3 酒店选在大新/明仕片区（如丽世、明仕周边精品民宿），离明天德天瀑布仅约 45 分钟。</p>
+                <button type="button" class="copy-place-btn" data-copy-place="大新明仕田园景区"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg><span>复制地名</span></button>
+              </div>
+            </div>
+          </details>
+        </article>
+<article class="leg-card">
+          <div class="leg-main">
+            <div class="leg-time-col">
+              <time class="leg-time">17:00</time>
+              <span class="leg-status">暂定</span>
+            </div>
+            <div class="leg-body">
+              <h3 class="leg-heading">入住大新 / 明仕精品酒店或野奢民宿（连住 2 晚 · 第1晚）</h3>
+              <p class="leg-summary">早早办理入住享受崇左极具口碑的山水度假酒店，泡澡喝茶看山影，晚间 6 人品尝壮乡河鱼与土菜；明天续住同一间房，6 人行李完全不用打包！</p>
+            </div>
+            <div class="leg-actions-col">
+              <div class="leg-distance">片区短途<span>连住2晚</span></div>
+              <div class="map-actions">
+                <a class="map-btn map-btn-primary" href="https://uri.amap.com/search?keyword=%E5%A4%A7%E6%96%B0%E6%98%8E%E4%BB%95%E7%94%B0%E5%9B%AD&callnative=1" rel="noopener noreferrer" aria-label="在高德地图中导航至大新明仕田园"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg><span>高德</span></a>
+                <a class="map-btn map-btn-secondary" href="https://api.map.baidu.com/geocoder?address=%E5%A4%A7%E6%96%B0%E6%98%8E%E4%BB%95%E7%94%B0%E5%9B%AD&output=html&src=guangxi_trip" rel="noopener noreferrer" aria-label="在百度地图中查看大新明仕田园">百度</a>
+              </div>
+            </div>
+          </div>
+          <details class="leg-more">
+            <summary class="leg-more-trigger">
+              <span class="leg-more-label-open">查看实用详情与贴士</span>
+              <span class="leg-more-label-close">收起实用详情</span>
+              <svg class="leg-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </summary>
+            <div class="leg-details">
+              <dl class="detail-grid"><div class="detail-item"><dt>选址要点</dt><dd>优选大新/明仕片区（距德天瀑布仅35–40km）</dd></div><div class="detail-item"><dt>连住优势</dt><dd>D3 不搬 6 人行李，上午睡醒享足酒店设施</dd></div><div class="detail-item"><dt>MPV 停车</dt><dd>精品度假村通常配宽敞地面停车区</dd></div></dl>
+              <div class="detail-footer">
+                <p class="detail-tip">若改住崇左江州市区，明天往返德天瀑布单程要近 2 小时，强烈建议连住选在大新/明仕一带。</p>
+                <button type="button" class="copy-place-btn" data-copy-place="大新明仕田园"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg><span>复制地名</span></button>
+              </div>
+            </div>
+          </details>
+        </article></section>
+      <nav class="day-footer-nav" aria-label="前一日与后一日"><label class="pager-btn" for="day-r-0" tabindex="0"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg><span>D1 南宁落地 · 市区过夜</span></label><label class="pager-btn" for="day-r-2" tabindex="0"><span>D3 享酒店 ⇄ 德天瀑布</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg></label></nav>
+    </div>
+<div class="day-view day-view-2" data-day-view="2">
+      <div class="day-header">
+        <div>
+          <h2 class="day-title">D3 · 睡到自然醒享酒店 → 轻装往返德天瀑布 → 续住明仕（第2晚）</h2>
+          <p class="day-span">2027年2月12日（周五） · 酒店慢享上午（行李留房）→ 12:30 轻装赴德天瀑布 → 17:30 轻松回酒店续住 · 全天仅约 80 km</p>
+        </div>
+        <div class="day-header-actions">
+          <span class="day-total-badge">80 km · 往返约 1h 30m</span>
+          <button type="button" class="toggle-all-btn" data-toggle-all="2">展开全部详情</button>
+        </div>
+      </div>
+      <section class="leg-list" aria-label="D3 路段与节点"><article class="leg-card">
+          <div class="leg-main">
+            <div class="leg-time-col">
+              <time class="leg-time">09:30</time>
+              <span class="leg-status">暂定</span>
+            </div>
+            <div class="leg-body">
+              <h3 class="leg-heading">酒店 / 民宿慢享上午 · 自然醒、露台早餐与泳池咖啡</h3>
+              <p class="leg-summary">因为今晚续住同一家酒店，全员彻底睡到自然醒！慢慢吃早餐、在稻田露台喝咖啡或泳池边发呆，把好酒店的上午体验值拉满，6 个人行李全部留在房间。</p>
+            </div>
+            <div class="leg-actions-col">
+              <div class="leg-distance">酒店内<span>慢享至 12:30</span></div>
+              <div class="map-actions">
+                <a class="map-btn map-btn-primary" href="https://uri.amap.com/search?keyword=%E5%A4%A7%E6%96%B0%E6%98%8E%E4%BB%95%E7%94%B0%E5%9B%AD&callnative=1" rel="noopener noreferrer" aria-label="在高德地图中导航至大新明仕田园"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg><span>高德</span></a>
+                <a class="map-btn map-btn-secondary" href="https://api.map.baidu.com/geocoder?address=%E5%A4%A7%E6%96%B0%E6%98%8E%E4%BB%95%E7%94%B0%E5%9B%AD&output=html&src=guangxi_trip" rel="noopener noreferrer" aria-label="在百度地图中查看大新明仕田园">百度</a>
+              </div>
+            </div>
+          </div>
+          <details class="leg-more" open>
+            <summary class="leg-more-trigger">
+              <span class="leg-more-label-open">查看实用详情与贴士</span>
+              <span class="leg-more-label-close">收起实用详情</span>
+              <svg class="leg-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </summary>
+            <div class="leg-details">
+              <dl class="detail-grid"><div class="detail-item"><dt>度假节奏</dt><dd>不退房、不搬行李，真正松弛度假的一天</dd></div><div class="detail-item"><dt>午餐安排</dt><dd>早餐吃饱，中午在酒店或硕龙镇吃越南卷粉</dd></div><div class="detail-item"><dt>证件提醒</dt><dd>下午去德天瀑布沿途有检查站，带实体身份证</dd></div></dl>
+              <div class="detail-footer">
+                <p class="detail-tip">只带轻便随身包、防晒和薄外套上 7 座 MPV，空车轻装开山路格外顺手。</p>
+                <button type="button" class="copy-place-btn" data-copy-place="大新明仕田园"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg><span>复制地名</span></button>
+              </div>
+            </div>
+          </details>
+        </article>
+<article class="leg-card">
+          <div class="leg-main">
+            <div class="leg-time-col">
+              <time class="leg-time">12:30</time>
+              <span class="leg-status">暂定</span>
+            </div>
+            <div class="leg-body">
+              <h3 class="leg-heading">轻装出发 → 德天跨国瀑布景区（下午错峰顺光游览）</h3>
+              <div class="leg-media-row">
+              <label class="spot-thumb-btn" for="modal-photo-detian" tabindex="0" aria-label="查看大图：德天跨国瀑布 · 梯级碧水叠瀑实景">
+                <img class="spot-thumb-img" src="images/spot-05.jpg" alt="德天跨国瀑布 · 梯级碧水叠瀑实景" width="760" height="475">
+                <span class="spot-thumb-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg><span>大图</span></span>
+              </label>
+              <p class="leg-summary">沿归春河界河风景道开约 45 分钟即达德天瀑布。13:30 后上午早班旅行团陆续撤离，太阳西移顺光观瀑更通透，乘景区接驳车悠闲走完三级叠瀑与中越风情街。</p>
+            </div>
+            </div>
+            <div class="leg-actions-col">
+              <div class="leg-distance">40 km<span>单程 45m · 游 3h</span></div>
+              <div class="map-actions">
+                <a class="map-btn map-btn-primary" href="https://uri.amap.com/search?keyword=%E5%BE%B7%E5%A4%A9%E8%B7%A8%E5%9B%BD%E7%80%91%E5%B8%83%E6%99%AF%E5%8C%BA&callnative=1" rel="noopener noreferrer" aria-label="在高德地图中导航至德天跨国瀑布景区"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg><span>高德</span></a>
+                <a class="map-btn map-btn-secondary" href="https://api.map.baidu.com/geocoder?address=%E5%BE%B7%E5%A4%A9%E8%B7%A8%E5%9B%BD%E7%80%91%E5%B8%83%E6%99%AF%E5%8C%BA&output=html&src=guangxi_trip" rel="noopener noreferrer" aria-label="在百度地图中查看德天跨国瀑布景区">百度</a>
+              </div>
+            </div>
+          </div>
+          <details class="leg-more">
+            <summary class="leg-more-trigger">
+              <span class="leg-more-label-open">查看实用详情与贴士</span>
+              <span class="leg-more-label-close">收起实用详情</span>
+              <svg class="leg-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </summary>
+            <div class="leg-details">
+              <dl class="detail-grid"><div class="detail-item"><dt>错峰优势</dt><dd>13:30 – 16:30 避开早班团客，光线更柔和</dd></div><div class="detail-item"><dt>季节水情</dt><dd>2 月冬春平水季，水流清澈翠绿层次分明</dd></div><div class="detail-item"><dt>交通接驳</dt><dd>MPV 停游客中心，统一换乘景区观光车</dd></div></dl>
+              <div class="detail-footer">
+                <p class="detail-tip">观瀑栈道台阶偏多，穿防滑运动鞋；逛完中越风情街可顺手买杯越南滴漏咖啡再返程。</p>
+                <button type="button" class="copy-place-btn" data-copy-place="德天跨国瀑布景区"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg><span>复制地名</span></button>
+              </div>
+            </div>
+          </details>
+        </article>
+<article class="leg-card">
+          <div class="leg-main">
+            <div class="leg-time-col">
+              <time class="leg-time">16:45</time>
+              <span class="leg-status">暂定</span>
+            </div>
+            <div class="leg-body">
+              <h3 class="leg-heading">返回明仕酒店续住（第2晚）· 悠闲晚餐与休整</h3>
+              <p class="leg-summary">16:45 轻松开 45 分钟回酒店，完全不用赶着天黑前开山路去靖西！回房冲澡换衣服，晚间在酒店或明仕镇轻松聚餐，养精蓄锐准备明天进靖西。</p>
+            </div>
+            <div class="leg-actions-col">
+              <div class="leg-distance">40 km<span>约 45m</span></div>
+              <div class="map-actions">
+                <a class="map-btn map-btn-primary" href="https://uri.amap.com/search?keyword=%E5%A4%A7%E6%96%B0%E6%98%8E%E4%BB%95%E7%94%B0%E5%9B%AD&callnative=1" rel="noopener noreferrer" aria-label="在高德地图中导航至大新明仕田园"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg><span>高德</span></a>
+                <a class="map-btn map-btn-secondary" href="https://api.map.baidu.com/geocoder?address=%E5%A4%A7%E6%96%B0%E6%98%8E%E4%BB%95%E7%94%B0%E5%9B%AD&output=html&src=guangxi_trip" rel="noopener noreferrer" aria-label="在百度地图中查看大新明仕田园">百度</a>
+              </div>
+            </div>
+          </div>
+          <details class="leg-more">
+            <summary class="leg-more-trigger">
+              <span class="leg-more-label-open">查看实用详情与贴士</span>
+              <span class="leg-more-label-close">收起实用详情</span>
+              <svg class="leg-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </summary>
+            <div class="leg-details">
+              <dl class="detail-grid"><div class="detail-item"><dt>安全优势</dt><dd>17:30 天黑前稳稳回到熟悉酒店，不走夜路</dd></div><div class="detail-item"><dt>明日节奏</dt><dd>D4 上午依旧不急，11:30–12:00 退房即可</dd></div><div class="detail-item"><dt>油量查看</dt><dd>顺手看一眼油表，明日进靖西再统一加满</dd></div></dl>
+              <div class="detail-footer">
+                <p class="detail-tip">这一晚续住把全趟最容易赶路的一段拆得极其从容，老人或怕折腾的同伴体验会好非常多。</p>
+                <button type="button" class="copy-place-btn" data-copy-place="大新明仕田园"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg><span>复制地名</span></button>
+              </div>
+            </div>
+          </details>
+        </article></section>
+      <nav class="day-footer-nav" aria-label="前一日与后一日"><label class="pager-btn" for="day-r-1" tabindex="0"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg><span>D2 南宁提车 → 明仕连住</span></label><label class="pager-btn" for="day-r-3" tabindex="0"><span>D4 明仕退房 → 靖西渠洋湖/鹅泉</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg></label></nav>
+    </div>
+<div class="day-view day-view-3" data-day-view="3">
+      <div class="day-header">
+        <div>
+          <h2 class="day-title">D4 · 11:30 从容退房 → 沿边公路赴靖西 → 渠洋湖与鹅泉日落</h2>
+          <p class="day-span">2027年2月13日（周六） · 明仕好酒店 11:30 退房 → G219 沿边公路（或合那高速）→ 渠洋湖环湖 → 鹅泉日落倒影 → 宿靖西</p>
+        </div>
+        <div class="day-header-actions">
+          <span class="day-total-badge">150 km · 约 2h 30m</span>
+          <button type="button" class="toggle-all-btn" data-toggle-all="3">展开全部详情</button>
+        </div>
+      </div>
+      <section class="leg-list" aria-label="D4 路段与节点"><article class="leg-card">
+          <div class="leg-main">
+            <div class="leg-time-col">
+              <time class="leg-time">11:30</time>
+              <span class="leg-status">暂定</span>
+            </div>
+            <div class="leg-body">
+              <h3 class="leg-heading">好酒店从容退房 → 经 G219 沿边公路（或合那高速）赴靖西</h3>
+              <div class="leg-media-row">
+              <label class="spot-thumb-btn" for="modal-photo-border" tabindex="0" aria-label="查看大图：G219 沿边公路 · 桂西南蔗林竹影与喀斯特山谷">
+                <img class="spot-thumb-img" src="images/spot-06.jpg" alt="G219 沿边公路 · 桂西南蔗林竹影与喀斯特山谷" width="760" height="475">
+                <span class="spot-thumb-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg><span>大图</span></span>
+              </label>
+              <p class="leg-summary">再睡一个自然醒并吃完早餐，11:30 退房装车出发！想看风景可选 G219 沿边风景道（约 1h 50m），想省时间直接走 S60 合那高速直达靖西仅约 1h 15m。</p>
+            </div>
+            </div>
+            <div class="leg-actions-col">
+              <div class="leg-distance">100 km<span>约 1h 15m–1h 50m</span></div>
+              <div class="map-actions">
+                <a class="map-btn map-btn-primary" href="https://uri.amap.com/search?keyword=%E9%9D%96%E8%A5%BF%E5%B8%82&callnative=1" rel="noopener noreferrer" aria-label="在高德地图中导航至靖西市"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg><span>高德</span></a>
+                <a class="map-btn map-btn-secondary" href="https://api.map.baidu.com/geocoder?address=%E9%9D%96%E8%A5%BF%E5%B8%82&output=html&src=guangxi_trip" rel="noopener noreferrer" aria-label="在百度地图中查看靖西市">百度</a>
+              </div>
+            </div>
+          </div>
+          <details class="leg-more" open>
+            <summary class="leg-more-trigger">
+              <span class="leg-more-label-open">查看实用详情与贴士</span>
+              <span class="leg-more-label-close">收起实用详情</span>
+              <svg class="leg-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </summary>
+            <div class="leg-details">
+              <dl class="detail-grid"><div class="detail-item"><dt>路线任选</dt><dd>S60 合那高速（1h 15m 快）或 G219 沿边（风景绝）</dd></div><div class="detail-item"><dt>午餐安排</dt><dd>13:00 抵达靖西市区吃本地午餐与米饺</dd></div><div class="detail-item"><dt>证件随身</dt><dd>走 G219 沿边段仍请全员随身携带身份证</dd></div></dl>
+              <div class="detail-footer">
+                <p class="detail-tip">7 座 MPV 走沿边弯道保持稳速，怕晕车的同伴优先坐前两排；中午到靖西吃饱喝足再逛湖。</p>
+                <button type="button" class="copy-place-btn" data-copy-place="靖西市"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg><span>复制地名</span></button>
+              </div>
+            </div>
+          </details>
+        </article>
+<article class="leg-card">
+          <div class="leg-main">
+            <div class="leg-time-col">
+              <time class="leg-time">13:45</time>
+              <span class="leg-status">暂定</span>
+            </div>
+            <div class="leg-body">
+              <h3 class="leg-heading">靖西渠洋湖 · 喀斯特高原湖泊环湖慢游（广西“小千岛湖”）</h3>
+              <div class="leg-media-row">
+              <label class="spot-thumb-btn" for="modal-photo-quyang" tabindex="0" aria-label="查看大图：靖西渠洋湖 · 喀斯特高原湖泊与环湖风光">
+                <img class="spot-thumb-img" src="images/spot-07.jpg" alt="靖西渠洋湖 · 喀斯特高原湖泊与环湖风光" width="760" height="475">
+                <span class="spot-thumb-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg><span>大图</span></span>
+              </label>
+              <p class="leg-summary">午后驱车 30 分钟抵达开阔治愈的渠洋湖。十几公里环湖路风光极美，7 座 MPV 沿湖慢开随时停靠草坡、观景湾拍照喝咖啡，全程零爬坡，也可包船游湖岛。</p>
+            </div>
+            </div>
+            <div class="leg-actions-col">
+              <div class="leg-distance">30 km<span>车程 30m · 游 2h</span></div>
+              <div class="map-actions">
+                <a class="map-btn map-btn-primary" href="https://uri.amap.com/search?keyword=%E9%9D%96%E8%A5%BF%E6%B8%A0%E6%B4%8B%E6%B9%96&callnative=1" rel="noopener noreferrer" aria-label="在高德地图中导航至靖西渠洋湖"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg><span>高德</span></a>
+                <a class="map-btn map-btn-secondary" href="https://api.map.baidu.com/geocoder?address=%E9%9D%96%E8%A5%BF%E6%B8%A0%E6%B4%8B%E6%B9%96&output=html&src=guangxi_trip" rel="noopener noreferrer" aria-label="在百度地图中查看靖西渠洋湖">百度</a>
+              </div>
+            </div>
+          </div>
+          <details class="leg-more">
+            <summary class="leg-more-trigger">
+              <span class="leg-more-label-open">查看实用详情与贴士</span>
+              <span class="leg-more-label-close">收起实用详情</span>
+              <svg class="leg-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </summary>
+            <div class="leg-details">
+              <dl class="detail-grid"><div class="detail-item"><dt>核心玩法</dt><dd>MPV 环湖随停拍照 / 湖畔草坡放空 / 游船</dd></div><div class="detail-item"><dt>轻松指数</dt><dd>人少景广、几乎不爬山，6 人聊天很惬意</dd></div><div class="detail-item"><dt>行车提示</dt><dd>湖边村道会车留意宽度，选开阔处靠边停</dd></div></dl>
+              <div class="detail-footer">
+                <p class="detail-tip">15:30 左右离开渠洋湖直奔鹅泉，正好接上鹅泉最美的夕阳暖金时段。</p>
+                <button type="button" class="copy-place-btn" data-copy-place="靖西渠洋湖"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg><span>复制地名</span></button>
+              </div>
+            </div>
+          </details>
+        </article>
+<article class="leg-card">
+          <div class="leg-main">
+            <div class="leg-time-col">
+              <time class="leg-time">16:00</time>
+              <span class="leg-status">暂定</span>
+            </div>
+            <div class="leg-body">
+              <h3 class="leg-heading">靖西鹅泉景区 · 16:00–17:45 黄金夕阳古石桥倒影</h3>
+              <div class="leg-media-row">
+              <label class="spot-thumb-btn" for="modal-photo-equan" tabindex="0" aria-label="查看大图：靖西鹅泉 · 清泉古石桥与喀斯特倒影">
+                <img class="spot-thumb-img" src="images/spot-08.jpg" alt="靖西鹅泉 · 清泉古石桥与喀斯特倒影" width="760" height="475">
+                <span class="spot-thumb-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg><span>大图</span></span>
+              </label>
+              <p class="leg-summary">2 月中旬靖西日落约 18:35，傍晚体感温暖且夕阳斜光将十五孔古石桥、初春田园与喀斯特山影染成暖金色，平路慢逛加 15 分钟小观景台俯瞰全景非常出片。</p>
+            </div>
+            </div>
+            <div class="leg-actions-col">
+              <div class="leg-distance">15 km<span>游玩约 1h 45m</span></div>
+              <div class="map-actions">
+                <a class="map-btn map-btn-primary" href="https://uri.amap.com/search?keyword=%E9%9D%96%E8%A5%BF%E9%B9%85%E6%B3%89%E6%99%AF%E5%8C%BA&callnative=1" rel="noopener noreferrer" aria-label="在高德地图中导航至靖西鹅泉景区"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg><span>高德</span></a>
+                <a class="map-btn map-btn-secondary" href="https://api.map.baidu.com/geocoder?address=%E9%9D%96%E8%A5%BF%E9%B9%85%E6%B3%89%E6%99%AF%E5%8C%BA&output=html&src=guangxi_trip" rel="noopener noreferrer" aria-label="在百度地图中查看靖西鹅泉景区">百度</a>
+              </div>
+            </div>
+          </div>
+          <details class="leg-more">
+            <summary class="leg-more-trigger">
+              <span class="leg-more-label-open">查看实用详情与贴士</span>
+              <span class="leg-more-label-close">收起实用详情</span>
+              <svg class="leg-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </summary>
+            <div class="leg-details">
+              <dl class="detail-grid"><div class="detail-item"><dt>黄金时段</dt><dd>16:00 – 17:45 暖金斜光拍古桥与水面波光</dd></div><div class="detail-item"><dt>双保险兜底</dt><dd>如遇阴雨光线不佳，明早 08:00 可 15 分钟再来补刷</dd></div><div class="detail-item"><dt>游览强度</dt><dd>平路为主、停车场近入口，轻松不累</dd></div></dl>
+              <div class="detail-footer">
+                <p class="detail-tip">2 月鹅泉周边常有初春油菜花点缀田间，配合古桥和喀斯特倒影非常有层次。</p>
+                <button type="button" class="copy-place-btn" data-copy-place="靖西鹅泉景区"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg><span>复制地名</span></button>
+              </div>
+            </div>
+          </details>
+        </article>
+<article class="leg-card">
+          <div class="leg-main">
+            <div class="leg-time-col">
+              <time class="leg-time">18:00</time>
+              <span class="leg-status">暂定</span>
+            </div>
+            <div class="leg-body">
+              <h3 class="leg-heading">靖西市区 / 旧州古镇入住 · 满油补给与靖西告别晚餐</h3>
+              <p class="leg-summary">15 分钟回靖西县城办理入住并给 7 座 MPV 加满油箱，晚间 6 人享用靖西大香糯、米饺与烤猪告别聚餐，顺便确认明天早上是否补刷鹅泉及机场出发时间。</p>
+            </div>
+            <div class="leg-actions-col">
+              <div class="leg-distance">10 km<span>约 15m</span></div>
+              <div class="map-actions">
+                <a class="map-btn map-btn-primary" href="https://uri.amap.com/search?keyword=%E9%9D%96%E8%A5%BF%E5%B8%82&callnative=1" rel="noopener noreferrer" aria-label="在高德地图中导航至靖西市"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg><span>高德</span></a>
+                <a class="map-btn map-btn-secondary" href="https://api.map.baidu.com/geocoder?address=%E9%9D%96%E8%A5%BF%E5%B8%82&output=html&src=guangxi_trip" rel="noopener noreferrer" aria-label="在百度地图中查看靖西市">百度</a>
+              </div>
+            </div>
+          </div>
+          <details class="leg-more">
+            <summary class="leg-more-trigger">
+              <span class="leg-more-label-open">查看实用详情与贴士</span>
+              <span class="leg-more-label-close">收起实用详情</span>
+              <svg class="leg-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </summary>
+            <div class="leg-details">
+              <dl class="detail-grid"><div class="detail-item"><dt>住宿选择</dt><dd>靖西市区（交通餐饮便）或旧州古镇（清静）</dd></div><div class="detail-item"><dt>提前满油</dt><dd>今晚在靖西县城加满油，明早直接上高速</dd></div><div class="detail-item"><dt>航班衔接</dt><dd>建议 D5 返程航班订在 15:00 以后最从容</dd></div></dl>
+              <div class="detail-footer">
+                <p class="detail-tip">靖西海拔约 740 米，2 月晚间偏凉清爽，出门吃饭记得穿件外套。</p>
+                <button type="button" class="copy-place-btn" data-copy-place="靖西市"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg><span>复制地名</span></button>
+              </div>
+            </div>
+          </details>
+        </article></section>
+      <nav class="day-footer-nav" aria-label="前一日与后一日"><label class="pager-btn" for="day-r-2" tabindex="0"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg><span>D3 享酒店 ⇄ 德天瀑布</span></label><label class="pager-btn" for="day-r-4" tabindex="0"><span>D5 靖西 → 南宁机场还车</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg></label></nav>
+    </div>
+<div class="day-view day-view-4" data-day-view="4">
+      <div class="day-header">
+        <div>
+          <h2 class="day-title">D5 · 可选鹅泉晨景补刷 → 全程高速直返南宁吴圩机场还车登机</h2>
+          <p class="day-span">2027年2月14日（周日） · 靖西市区（可选 08:00 鹅泉补救二刷）→ S60 合那高速 + G7211 南友高速 → 南宁吴圩机场 · 约 2.8 小时全程高速</p>
+        </div>
+        <div class="day-header-actions">
+          <span class="day-total-badge">245 km · 约 2h 50m</span>
+          <button type="button" class="toggle-all-btn" data-toggle-all="4">展开全部详情</button>
+        </div>
+      </div>
+      <section class="leg-list" aria-label="D5 路段与节点"><article class="leg-card">
+          <div class="leg-main">
+            <div class="leg-time-col">
+              <time class="leg-time">08:00</time>
+              <span class="leg-status">暂定</span>
+            </div>
+            <div class="leg-body">
+              <h3 class="leg-heading">【可选补救】靖西鹅泉清晨顺光二刷（如 D4 阴雨或早起摄影党）</h3>
+              <p class="leg-summary">因为就住在 15 分钟外的靖西县城，如果 D4 傍晚碰上阴雨没看到好光线，或者有同伴想拍无风镜面晨雾+顺光碧绿泉水，可在 08:00–09:00 轻松补逛 45 分钟再回酒店出发；若 D4 已拍满意则直接睡到 09:00！</p>
+            </div>
+            <div class="leg-actions-col">
+              <div class="leg-distance">可选 · 20 km<span>往返约 1h</span></div>
+              <div class="map-actions">
+                <a class="map-btn map-btn-primary" href="https://uri.amap.com/search?keyword=%E9%9D%96%E8%A5%BF%E9%B9%85%E6%B3%89%E6%99%AF%E5%8C%BA&callnative=1" rel="noopener noreferrer" aria-label="在高德地图中导航至靖西鹅泉景区"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg><span>高德</span></a>
+                <a class="map-btn map-btn-secondary" href="https://api.map.baidu.com/geocoder?address=%E9%9D%96%E8%A5%BF%E9%B9%85%E6%B3%89%E6%99%AF%E5%8C%BA&output=html&src=guangxi_trip" rel="noopener noreferrer" aria-label="在百度地图中查看靖西鹅泉景区">百度</a>
+              </div>
+            </div>
+          </div>
+          <details class="leg-more" open>
+            <summary class="leg-more-trigger">
+              <span class="leg-more-label-open">查看实用详情与贴士</span>
+              <span class="leg-more-label-close">收起实用详情</span>
+              <svg class="leg-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </summary>
+            <div class="leg-details">
+              <dl class="detail-grid"><div class="detail-item"><dt>触发条件</dt><dd>D4 阴雨补救 / 想拍晨雾无风顺光镜面水草</dd></div><div class="detail-item"><dt>穿衣提醒</dt><dd>2 月靖西清晨约 8–12℃ 偏凉，注意保暖</dd></div><div class="detail-item"><dt>跳过选项</dt><dd>D4 满意则直接跳过，09:30 从容退房出发</dd></div></dl>
+              <div class="detail-footer">
+                <p class="detail-tip">这项是“双向兜底”弹性项：进可拍顺光无风镜面，退可多睡一小时懒觉。</p>
+                <button type="button" class="copy-place-btn" data-copy-place="靖西鹅泉景区"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg><span>复制地名</span></button>
+              </div>
+            </div>
+          </details>
+        </article>
+<article class="leg-card">
+          <div class="leg-main">
+            <div class="leg-time-col">
+              <time class="leg-time">09:30</time>
+              <span class="leg-status">暂定</span>
+            </div>
+            <div class="leg-body">
+              <h3 class="leg-heading">靖西出发 → 全程高速直返南宁吴圩机场（合那 + 南友高速）</h3>
+              <p class="leg-summary">09:30 准时退房驶上 S60 合那高速转 G7211 南友高速，全程约 235 km 均为宽阔高速，约 2 小时 45 分钟直抵机场方向，中途在服务区短休轮换一次主驾。</p>
+            </div>
+            <div class="leg-actions-col">
+              <div class="leg-distance">225 km<span>约 2h 40m</span></div>
+              <div class="map-actions">
+                <a class="map-btn map-btn-primary" href="https://uri.amap.com/search?keyword=%E5%8D%97%E5%AE%81%E5%90%B4%E5%9C%A9%E5%9B%BD%E9%99%85%E6%9C%BA%E5%9C%BA&callnative=1" rel="noopener noreferrer" aria-label="在高德地图中导航至南宁吴圩国际机场"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg><span>高德</span></a>
+                <a class="map-btn map-btn-secondary" href="https://api.map.baidu.com/geocoder?address=%E5%8D%97%E5%AE%81%E5%90%B4%E5%9C%A9%E5%9B%BD%E9%99%85%E6%9C%BA%E5%9C%BA&output=html&src=guangxi_trip" rel="noopener noreferrer" aria-label="在百度地图中查看南宁吴圩国际机场">百度</a>
+              </div>
+            </div>
+          </div>
+          <details class="leg-more">
+            <summary class="leg-more-trigger">
+              <span class="leg-more-label-open">查看实用详情与贴士</span>
+              <span class="leg-more-label-close">收起实用详情</span>
+              <svg class="leg-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </summary>
+            <div class="leg-details">
+              <dl class="detail-grid"><div class="detail-item"><dt>推荐航班</dt><dd>强烈建议返程航班定在 15:00 – 18:00 之间</dd></div><div class="detail-item"><dt>中途换驾</dt><dd>崇左/扶绥服务区休整 15 分钟并换主驾</dd></div><div class="detail-item"><dt>交车联络</dt><dd>提前 1 小时联系租车门店确认 T2 交车楼层</dd></div></dl>
+              <div class="detail-footer">
+                <p class="detail-tip">若最终只能买到 13:00 前的早班机，则建议将 D4 晚住宿改为回撤至崇左市区，避免 D5 过早赶路。</p>
+                <button type="button" class="copy-place-btn" data-copy-place="南宁吴圩国际机场"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg><span>复制地名</span></button>
+              </div>
+            </div>
+          </details>
+        </article>
+<article class="leg-card">
+          <div class="leg-main">
+            <div class="leg-time-col">
+              <time class="leg-time">12:20</time>
+              <span class="leg-status">暂定</span>
+            </div>
+            <div class="leg-body">
+              <h3 class="leg-heading">吴圩机场外围加满油箱 · 简餐与 MPV 三排物品清点</h3>
+              <p class="leg-summary">在距机场 10–15 公里内的吴圩镇正规油站将 7 座 MPV 加满油并留存小票，顺便吃简餐，安排 1 位同伴专门扫一遍二三排座椅缝隙、杯架和充电线。</p>
+            </div>
+            <div class="leg-actions-col">
+              <div class="leg-distance">12 km<span>约 15m</span></div>
+              <div class="map-actions">
+                <a class="map-btn map-btn-primary" href="https://uri.amap.com/search?keyword=%E5%8D%97%E5%AE%81%E5%90%B4%E5%9C%A9%E9%95%87&callnative=1" rel="noopener noreferrer" aria-label="在高德地图中导航至南宁吴圩镇"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg><span>高德</span></a>
+                <a class="map-btn map-btn-secondary" href="https://api.map.baidu.com/geocoder?address=%E5%8D%97%E5%AE%81%E5%90%B4%E5%9C%A9%E9%95%87&output=html&src=guangxi_trip" rel="noopener noreferrer" aria-label="在百度地图中查看南宁吴圩镇">百度</a>
+              </div>
+            </div>
+          </div>
+          <details class="leg-more">
+            <summary class="leg-more-trigger">
+              <span class="leg-more-label-open">查看实用详情与贴士</span>
+              <span class="leg-more-label-close">收起实用详情</span>
+              <svg class="leg-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </summary>
+            <div class="leg-details">
+              <dl class="detail-grid"><div class="detail-item"><dt>满油还车</dt><dd>保留加油凭证，还车核验更高效</dd></div><div class="detail-item"><dt>遗落检查</dt><dd>重点检查 MPV 后排门板、杯架与尾箱角落</dd></div><div class="detail-item"><dt>时间缓冲</dt><dd>节假日临近多留 30 分钟进场与验车余量</dd></div></dl>
+              <div class="detail-footer">
+                <p class="detail-tip">6 人同坐一台 MPV 交车只办一单，下车分工推 2 台机场行李车最省事。</p>
+                <button type="button" class="copy-place-btn" data-copy-place="南宁吴圩镇"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg><span>复制地名</span></button>
+              </div>
+            </div>
+          </details>
+        </article>
+<article class="leg-card">
+          <div class="leg-main">
+            <div class="leg-time-col">
+              <time class="leg-time">13:00</time>
+              <span class="leg-status">暂定</span>
+            </div>
+            <div class="leg-body">
+              <h3 class="leg-heading">南宁吴圩国际机场 · 7座MPV 异店还车与值机返程（暂定 15:30+ 航班）</h3>
+              <p class="leg-summary">抵达 T2 停车楼办理 7 座 MPV 异店还车验车、核对油表里程与押金结算，随后轻松办理托运安检，结束 5 日广西松弛山水自驾环线。</p>
+            </div>
+            <div class="leg-actions-col">
+              <div class="leg-distance">8 km · 终点<span>建议 15:00 后航班</span></div>
+              <div class="map-actions">
+                <a class="map-btn map-btn-primary" href="https://uri.amap.com/search?keyword=%E5%8D%97%E5%AE%81%E5%90%B4%E5%9C%A9%E5%9B%BD%E9%99%85%E6%9C%BA%E5%9C%BAT2%E8%88%AA%E7%AB%99%E6%A5%BC&callnative=1" rel="noopener noreferrer" aria-label="在高德地图中导航至南宁吴圩国际机场T2航站楼"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg><span>高德</span></a>
+                <a class="map-btn map-btn-secondary" href="https://api.map.baidu.com/geocoder?address=%E5%8D%97%E5%AE%81%E5%90%B4%E5%9C%A9%E5%9B%BD%E9%99%85%E6%9C%BA%E5%9C%BAT2%E8%88%AA%E7%AB%99%E6%A5%BC&output=html&src=guangxi_trip" rel="noopener noreferrer" aria-label="在百度地图中查看南宁吴圩国际机场T2航站楼">百度</a>
+              </div>
+            </div>
+          </div>
+          <details class="leg-more">
+            <summary class="leg-more-trigger">
+              <span class="leg-more-label-open">查看实用详情与贴士</span>
+              <span class="leg-more-label-close">收起实用详情</span>
+              <svg class="leg-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </summary>
+            <div class="leg-details">
+              <dl class="detail-grid"><div class="detail-item"><dt>验车留档</dt><dd>环车拍摄外观、油表与仪表盘公里数</dd></div><div class="detail-item"><dt>航班状态</dt><dd>往返航班号与具体起降时刻待确认</dd></div><div class="detail-item"><dt>全程统计</dt><dd>4天 7座MPV 自驾 · 总计约 690 km</dd></div></dl>
+              <div class="detail-footer">
+                <p class="detail-tip">酸嘢汤汁、酱料、酒饮等伴手礼记得提前集中托运；航班出票后回填时刻即可精准微调。</p>
+                <button type="button" class="copy-place-btn" data-copy-place="南宁吴圩国际机场T2航站楼"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg><span>复制地名</span></button>
+              </div>
+            </div>
+          </details>
+        </article></section>
+      <nav class="day-footer-nav" aria-label="前一日与后一日"><label class="pager-btn" for="day-r-3" tabindex="0"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg><span>D4 明仕退房 → 靖西渠洋湖/鹅泉</span></label><span class="pager-btn is-disabled" aria-disabled="true"><span>已是最后一天</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg></span></nav>
+    </div>
+      </main>
+
+      <aside class="essentials-rail" aria-label="环线地图与6人MPV自驾要点">
+        <section class="rail-section">
+          <div class="rail-heading-row">
+            <h2 class="rail-heading">广西风物手绘环线图</h2>
+            <label class="map-zoom-btn" for="modal-map" tabindex="0" aria-label="放大查看手绘环线图"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg><span>放大全图</span></label>
+          </div>
+          <div class="loop-svg-wrap">
+    <svg class="loop-svg" viewBox="0 0 360 268" role="img" aria-label="广西5日手绘风物自驾路线图">
+      <defs>
+        <linearGradient id="gx-sky-r" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#E7F5EE"/>
+          <stop offset="48%" stop-color="#F5FAF5"/>
+          <stop offset="100%" stop-color="#F2F8F1"/>
+        </linearGradient>
+        <linearGradient id="gx-lake-r" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0%" stop-color="#B9E3DB"/>
+          <stop offset="100%" stop-color="#9BD4CA"/>
+        </linearGradient>
+      </defs>
+      <rect x="0.5" y="0.5" width="359" height="267" rx="11.5" fill="url(#gx-sky-r)" stroke="#CCE0CE" stroke-width="1"/>
+      <g fill="#FFFFFF" opacity="0.82">
+        <path d="M136 22c0-4 3.5-7 8-7 3.2 0 6 1.7 7.2 4.3 1-.5 2.1-.8 3.3-.8 3.6 0 6.5 2.7 6.5 6H136v-2.5z"/>
+        <path d="M214 34c0-3 2.7-5.5 6-5.5 2.4 0 4.5 1.3 5.4 3.2.8-.4 1.7-.6 2.6-.6 2.8 0 5 2 5 4.5h-19v-1.6z"/>
+      </g>
+      <g opacity="0.9">
+        <path d="M14 96 Q24 64 34 96 Q44 58 55 96 Q64 72 72 96 Z" fill="#D5E8D5"/>
+        <path d="M150 132 Q161 96 172 132 Q184 86 197 132 Q208 104 218 132 Z" fill="#CFE5CF"/>
+        <path d="M196 132 Q206 106 216 132 Q225 112 234 132 Z" fill="#DDECDD"/>
+        <path d="M68 182 Q80 148 92 182 Q103 156 114 182 Z" fill="#D5E8D5"/>
+      </g>
+      <path d="M40 72 Q52 60 72 64 Q88 68 86 80 Q80 90 58 88 Q36 86 40 72 Z" fill="url(#gx-lake-r)" opacity="0.88"/>
+      <path d="M51 77 Q54 70 57 77 Z M65 74 Q69 66 73 74 Z M74 80 Q77 75 80 80 Z" fill="#5D9C76"/>
+      <path d="M154 146 Q172 136 184 148 Q196 158 214 148" fill="none" stroke="#B6DFD7" stroke-width="5" stroke-linecap="round"/>
+      <path d="M14 164 Q26 236 146 254" fill="none" stroke="#D7B796" stroke-width="1.4" stroke-dasharray="3 4"/>
+      <text x="20" y="256" font-size="8.5" font-weight="600" fill="#9A7853">中越边境线方向</text>
+
+      <path class="loop-seg-casing" d="M286 202 Q322 144 294 86"/>
+      <path class="loop-seg-casing" d="M294 86 Q244 106 188 142"/>
+      <path class="loop-seg-casing" d="M188 142 Q150 166 110 178"/>
+      <path class="loop-seg-casing" d="M188 142 Q132 110 76 94"/>
+      <path class="loop-seg-casing" d="M76 94 C10 174 88 260 286 202"/>
+
+      <path data-seg="seg-d1" class="loop-seg" d="M286 202 Q322 144 294 86"/>
+      <path data-seg="seg-d2" class="loop-seg" d="M294 86 Q244 106 188 142"/>
+      <path data-seg="seg-d3" class="loop-seg" d="M188 142 Q150 166 110 178"/>
+      <path data-seg="seg-d4" class="loop-seg" d="M188 142 Q132 110 76 94"/>
+      <path data-seg="seg-d5" class="loop-seg" d="M76 94 C10 174 88 260 286 202"/>
+
+      <g class="loop-road-pill" data-seg="seg-d1" transform="translate(291 137)"><rect x="0" y="0" width="52" height="16" rx="8"/><text x="26" y="11" text-anchor="middle">约车进城</text></g>
+      <g class="loop-road-pill" data-seg="seg-d2" transform="translate(226 100)"><rect x="0" y="0" width="66" height="16" rx="8"/><text x="33" y="11" text-anchor="middle">合那最美高速</text></g>
+      <g class="loop-road-pill" data-seg="seg-d3" transform="translate(136 164)"><rect x="0" y="0" width="64" height="16" rx="8"/><text x="32" y="11" text-anchor="middle">轻装往返45m</text></g>
+      <g class="loop-road-pill" data-seg="seg-d4" transform="translate(106 96)"><rect x="0" y="0" width="52" height="16" rx="8"/><text x="26" y="11" text-anchor="middle">G219沿边</text></g>
+      <g class="loop-road-pill" data-seg="seg-d5" transform="translate(130 227)"><rect x="0" y="0" width="76" height="16" rx="8"/><text x="38" y="11" text-anchor="middle">全程高速约2.8h</text></g>
+
+      <g transform="translate(284 48)" stroke="#246E43" stroke-width="1.2" fill="#FFFFFF">
+        <path d="M10 2 L4 9 H16 Z M10 7 L3 14 H17 Z M10 12 L2 19 H18 Z"/><rect x="6" y="19" width="8" height="7" fill="#E3F2E7"/>
+      </g>
+      <g transform="translate(174 104)">
+        <path d="M14 4 L4 12 H24 Z" fill="#C97B36"/><rect x="7" y="12" width="14" height="9" rx="1" fill="#FFF8EE" stroke="#965310" stroke-width="1"/><rect x="12" y="15" width="4" height="6" fill="#C97B36"/>
+      </g>
+      <g transform="translate(96 138)">
+        <path d="M4 16 Q14 10 24 16" fill="none" stroke="#469A8E" stroke-width="2.2" stroke-linecap="round"/><path d="M7 16 V24 M12 14 V25 M17 14 V25 M21 16 V24" stroke="#62B5A9" stroke-width="2" stroke-linecap="round"/><ellipse cx="14" cy="25" rx="11" ry="2.6" fill="#A9DCD4"/>
+      </g>
+      <g transform="translate(84 106)" stroke="#2E6B4A" stroke-width="1.2" fill="#F2F8F3">
+        <path d="M0 10 H24 M2 10 Q6 4 10 10 M10 10 Q14 4 18 10 M18 10 Q21 5 24 10" fill="none"/>
+      </g>
+      <g transform="translate(298 184) rotate(-25)" fill="#246E43">
+        <path d="M0 6 L14 6 L9 1 L11 1 L17 6 L21 6 C22.5 6 22.5 8 21 8 L17 8 L11 13 L9 13 L14 8 L0 8 Z"/>
+      </g>
+
+      <g data-node="node-nanning" class="loop-node-group">
+        <circle class="loop-node-ring" cx="294" cy="86" r="11"/><circle class="loop-node-dot" cx="294" cy="86" r="5.5"/>
+        <text class="loop-node-label" text-anchor="middle" x="294" y="23">D1 南宁市区</text>
+        <text class="loop-node-sub" text-anchor="middle" x="294" y="36">青秀山 · 三街两巷</text>
+      </g>
+      <g data-node="node-mingshi" class="loop-node-group">
+        <circle class="loop-node-ring" cx="188" cy="142" r="11"/><circle class="loop-node-dot" cx="188" cy="142" r="5.5"/>
+        <rect x="146" y="60" width="76" height="16" rx="8" fill="#FFF5E6" stroke="#E8CAA0" stroke-width="1"/>
+        <text x="184" y="71" text-anchor="middle" font-size="8.8" font-weight="700" fill="#965310">D2–D3 连住2晚</text>
+        <text class="loop-node-label" text-anchor="middle" x="184" y="92">明仕田园</text>
+      </g>
+      <g data-node="node-detian" class="loop-node-group">
+        <circle class="loop-node-ring" cx="110" cy="178" r="11"/><circle class="loop-node-dot" cx="110" cy="178" r="5.5"/>
+        <text class="loop-node-label" text-anchor="middle" x="138" y="196">D3 德天瀑布</text>
+        <text class="loop-node-sub" text-anchor="middle" x="138" y="208">下午错峰顺光</text>
+      </g>
+      <g data-node="node-jingxi" class="loop-node-group">
+        <circle class="loop-node-ring" cx="76" cy="94" r="11"/><circle class="loop-node-dot" cx="76" cy="94" r="5.5"/>
+        <text class="loop-node-label" text-anchor="start" x="16" y="30">D4 靖西（宿）</text>
+        <text class="loop-node-sub" text-anchor="start" x="16" y="43">渠洋湖 · 鹅泉日落</text>
+      </g>
+      <g data-node="node-airport" class="loop-node-group">
+        <circle class="loop-node-ring" cx="286" cy="202" r="11"/><circle class="loop-node-dot" cx="286" cy="202" r="5.5"/>
+        <text class="loop-node-label" text-anchor="middle" x="286" y="224">D5 南宁机场</text>
+        <text class="loop-node-sub" text-anchor="middle" x="286" y="237">异店还车返程</text>
+      </g>
+
+      <!-- 4 pure-CSS MPV markers (zero SVG CSS-transform compatibility risk on iOS!) -->
+      <g class="map-mpv-static map-mpv-d2" transform="translate(254 126)"><circle cx="0" cy="0" r="11.5" fill="#246E43" stroke="#FFFFFF" stroke-width="2"/><path d="M-5.5 2 H5.5 V-1 L3.8 -3.8 H-3.8 L-5.5 -1 Z" fill="#FFFFFF"/><circle cx="-3.2" cy="2.8" r="1.3" fill="#D7F2E1"/><circle cx="3.2" cy="2.8" r="1.3" fill="#D7F2E1"/></g>
+      <g class="map-mpv-static map-mpv-d3" transform="translate(148 162)"><circle cx="0" cy="0" r="11.5" fill="#246E43" stroke="#FFFFFF" stroke-width="2"/><path d="M-5.5 2 H5.5 V-1 L3.8 -3.8 H-3.8 L-5.5 -1 Z" fill="#FFFFFF"/><circle cx="-3.2" cy="2.8" r="1.3" fill="#D7F2E1"/><circle cx="3.2" cy="2.8" r="1.3" fill="#D7F2E1"/></g>
+      <g class="map-mpv-static map-mpv-d4" transform="translate(134 124)"><circle cx="0" cy="0" r="11.5" fill="#246E43" stroke="#FFFFFF" stroke-width="2"/><path d="M-5.5 2 H5.5 V-1 L3.8 -3.8 H-3.8 L-5.5 -1 Z" fill="#FFFFFF"/><circle cx="-3.2" cy="2.8" r="1.3" fill="#D7F2E1"/><circle cx="3.2" cy="2.8" r="1.3" fill="#D7F2E1"/></g>
+      <g class="map-mpv-static map-mpv-d5" transform="translate(162 218)"><circle cx="0" cy="0" r="11.5" fill="#246E43" stroke="#FFFFFF" stroke-width="2"/><path d="M-5.5 2 H5.5 V-1 L3.8 -3.8 H-3.8 L-5.5 -1 Z" fill="#FFFFFF"/><circle cx="-3.2" cy="2.8" r="1.3" fill="#D7F2E1"/><circle cx="3.2" cy="2.8" r="1.3" fill="#D7F2E1"/></g>
+    </svg>
+    <!-- Pure HTML <label> clickable hotspots over all 5 map stations (100% iPhone & Zero-JS safe!) -->
+    <label class="map-hotspot" for="day-r-0" style="left:69%;top:3%;width:28%;height:34%;" aria-label="切换至 D1 南宁市区过夜"></label>
+    <label class="map-hotspot" for="day-r-1" style="left:39%;top:21%;width:24%;height:36%;" aria-label="切换至 D2 大新明仕田园连住2晚"></label>
+    <label class="map-hotspot" for="day-r-2" style="left:21%;top:50%;width:29%;height:30%;" aria-label="切换至 D3 德天跨国瀑布"></label>
+    <label class="map-hotspot" for="day-r-3" style="left:3%;top:6%;width:32%;height:36%;" aria-label="切换至 D4 靖西渠洋湖与鹅泉"></label>
+    <label class="map-hotspot" for="day-r-4" style="left:67%;top:68%;width:30%;height:26%;" aria-label="切换至 D5 南宁吴圩机场还车"></label>
+  </div>
+          <p class="loop-caption loop-cap-0">当前高亮：D1 南宁落地 · 市区过夜（首日暂不租车 · 省1天车费与停车烦恼）</p>
+<p class="loop-caption loop-cap-1">当前高亮：D2 南宁提车 → 明仕连住（215 km · 市区取车机场还 · 入住好酒店连住2晚）</p>
+<p class="loop-caption loop-cap-2">当前高亮：D3 享酒店 ⇄ 德天瀑布（80 km · 行李全留房间 · 轻装45分钟往返德天）</p>
+<p class="loop-caption loop-cap-3">当前高亮：D4 明仕退房 → 靖西渠洋湖/鹅泉（150 km · 11:30退房 · 渠洋湖 + 鹅泉黄金日落 · 宿靖西）</p>
+<p class="loop-caption loop-cap-4">当前高亮：D5 靖西 → 南宁机场还车（245 km · 可选鹅泉晨景补救 · 建议买15:00后航班）</p>
+        </section>
+
+        <section class="rail-section">
+          <div class="rail-heading-row">
+            <h2 class="rail-heading">6人 · 7座MPV 自驾要点</h2>
+            <span class="rail-meta">全员共享</span>
+          </div>
+          <ul class="essentials-list"><li class="essential-item"><svg class="essential-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14v-5l-2-5H7l-2 5v5Z"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg><div><span class="essential-label">D2–D5 租 1台 7座MPV</span><span class="essential-value">D1 宿南宁不租车；D2 早南宁市区取 1 台大空间 7 座 MPV，D5 吴圩机场异店还车，建议带 20–22 寸箱并排 2 位轮换主驾</span></div></li>
+<li class="essential-item"><svg class="essential-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6l7-3Z"/><path d="M9.5 12.2l1.8 1.8 3.6-3.8"/></svg><div><span class="essential-label">连住选址与边境证件</span><span class="essential-value">D2–D3 连住优选大新/明仕片区（距德天仅 45 分钟）；去德天瀑布与沿边公路全员务必随身带实体身份证</span></div></li>
+<li class="essential-item"><svg class="essential-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 20L9 4"/><path d="M18 20L15 4"/><path d="M12 7v2.5"/><path d="M12 13v3"/></svg><div><span class="essential-label">航班时间与鹅泉兜底</span><span class="essential-value">D4 宿靖西后 D5 返机场全程高速约 2.8h，建议买 15:00 后返程航班；D4 阴雨时 D5 早 08:00 可 15 分钟补刷鹅泉</span></div></li>
+<li class="essential-item"><svg class="essential-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V6a2 2 0 0 1 2-2h7a2 2 0 0 1 2 2v14"/><path d="M3 20h13"/><path d="M7 8h5"/><path d="M15 9h2a2 2 0 0 1 2 2v4a1.5 1.5 0 0 0 3 0v-5l-2-2"/></svg><div><span class="essential-label">加油与离线地图</span><span class="essential-value">D4 晚在靖西县城统一加满油，D5 抵机场外围补满交车；D1 在南宁提前下载高德广西离线地图包</span></div></li></ul>
+        </section>
+
+        <section class="rail-section">
+          <div class="rail-heading-row">
+            <h2 class="rail-heading">行前待确认清单</h2>
+            <span class="rail-meta is-pending" id="pending-count">4 / 4 项待定</span>
+          </div>
+          <ul class="pending-list"><li><label class="pending-label"><input type="checkbox" class="pending-checkbox" data-pending-id="p-flights"><span class="pending-text">确认 6 人往返南宁航班（D5 返程强烈建议选 15:00 后班次）</span></label></li>
+<li><label class="pending-label"><input type="checkbox" class="pending-checkbox" data-pending-id="p-mpv"><span class="pending-text">预订 D2 南宁市区取、D5 机场还的 1 台大空间 7 座 MPV 并定好轮换主驾</span></label></li>
+<li><label class="pending-label"><input type="checkbox" class="pending-checkbox" data-pending-id="p-hotels"><span class="pending-text">预订住宿：D1 南宁、D2–D3 大新/明仕好酒店连住 2 晚、D4 靖西或旧州</span></label></li>
+<li><label class="pending-label"><input type="checkbox" class="pending-checkbox" data-pending-id="p-d4route"><span class="pending-text">敲定 D4 赴靖西走合那高速（快）还是 G219 沿边公路（景美）</span></label></li></ul>
+        </section>
+      </aside>
+    </div>
+
+    <div class="css-modal css-modal-photo-qingxiu" role="dialog" aria-modal="true" aria-label="南宁青秀山 · 龙象塔与亚热带绿林晨景">
+      <label class="css-modal-backdrop" for="modal-photo-qingxiu" aria-label="关闭大图"></label>
+      <div class="css-modal-card">
+        <img class="photo-dialog-img" src="images/spot-01.jpg" alt="南宁青秀山 · 龙象塔与亚热带绿林晨景" width="760" height="475">
+        <div class="photo-dialog-bar">
+          <div>
+            <div class="photo-dialog-title">南宁青秀山 · 龙象塔与亚热带绿林晨景</div>
+            <div class="photo-dialog-credit">风貌参考图</div>
+          </div>
+          <label class="photo-dialog-close" for="modal-photo-qingxiu" tabindex="0">关闭</label>
+        </div>
+      </div>
+    </div>
+<div class="css-modal css-modal-photo-sanjie" role="dialog" aria-modal="true" aria-label="南宁三街两巷 · 岭南骑楼青砖夜色">
+      <label class="css-modal-backdrop" for="modal-photo-sanjie" aria-label="关闭大图"></label>
+      <div class="css-modal-card">
+        <img class="photo-dialog-img" src="images/spot-02.jpg" alt="南宁三街两巷 · 岭南骑楼青砖夜色" width="760" height="475">
+        <div class="photo-dialog-bar">
+          <div>
+            <div class="photo-dialog-title">南宁三街两巷 · 岭南骑楼青砖夜色</div>
+            <div class="photo-dialog-credit">风貌参考图</div>
+          </div>
+          <label class="photo-dialog-close" for="modal-photo-sanjie" tabindex="0">关闭</label>
+        </div>
+      </div>
+    </div>
+<div class="css-modal css-modal-photo-hena" role="dialog" aria-modal="true" aria-label="合那高速 · 崇左至大新喀斯特峰林高架段">
+      <label class="css-modal-backdrop" for="modal-photo-hena" aria-label="关闭大图"></label>
+      <div class="css-modal-card">
+        <img class="photo-dialog-img" src="images/spot-03.jpg" alt="合那高速 · 崇左至大新喀斯特峰林高架段" width="760" height="475">
+        <div class="photo-dialog-bar">
+          <div>
+            <div class="photo-dialog-title">合那高速 · 崇左至大新喀斯特峰林高架段</div>
+            <div class="photo-dialog-credit">风貌参考图</div>
+          </div>
+          <label class="photo-dialog-close" for="modal-photo-hena" tabindex="0">关闭</label>
+        </div>
+      </div>
+    </div>
+<div class="css-modal css-modal-photo-mingshi" role="dialog" aria-modal="true" aria-label="大新明仕田园 · 碧水峰林与竹筏风光">
+      <label class="css-modal-backdrop" for="modal-photo-mingshi" aria-label="关闭大图"></label>
+      <div class="css-modal-card">
+        <img class="photo-dialog-img" src="images/spot-04.jpg" alt="大新明仕田园 · 碧水峰林与竹筏风光" width="760" height="475">
+        <div class="photo-dialog-bar">
+          <div>
+            <div class="photo-dialog-title">大新明仕田园 · 碧水峰林与竹筏风光</div>
+            <div class="photo-dialog-credit">风貌参考图</div>
+          </div>
+          <label class="photo-dialog-close" for="modal-photo-mingshi" tabindex="0">关闭</label>
+        </div>
+      </div>
+    </div>
+<div class="css-modal css-modal-photo-detian" role="dialog" aria-modal="true" aria-label="德天跨国瀑布 · 梯级碧水叠瀑实景">
+      <label class="css-modal-backdrop" for="modal-photo-detian" aria-label="关闭大图"></label>
+      <div class="css-modal-card">
+        <img class="photo-dialog-img" src="images/spot-05.jpg" alt="德天跨国瀑布 · 梯级碧水叠瀑实景" width="760" height="475">
+        <div class="photo-dialog-bar">
+          <div>
+            <div class="photo-dialog-title">德天跨国瀑布 · 梯级碧水叠瀑实景</div>
+            <div class="photo-dialog-credit">实景照片 · Wikimedia Commons</div>
+          </div>
+          <label class="photo-dialog-close" for="modal-photo-detian" tabindex="0">关闭</label>
+        </div>
+      </div>
+    </div>
+<div class="css-modal css-modal-photo-border" role="dialog" aria-modal="true" aria-label="G219 沿边公路 · 桂西南蔗林竹影与喀斯特山谷">
+      <label class="css-modal-backdrop" for="modal-photo-border" aria-label="关闭大图"></label>
+      <div class="css-modal-card">
+        <img class="photo-dialog-img" src="images/spot-06.jpg" alt="G219 沿边公路 · 桂西南蔗林竹影与喀斯特山谷" width="760" height="475">
+        <div class="photo-dialog-bar">
+          <div>
+            <div class="photo-dialog-title">G219 沿边公路 · 桂西南蔗林竹影与喀斯特山谷</div>
+            <div class="photo-dialog-credit">风貌参考图</div>
+          </div>
+          <label class="photo-dialog-close" for="modal-photo-border" tabindex="0">关闭</label>
+        </div>
+      </div>
+    </div>
+<div class="css-modal css-modal-photo-equan" role="dialog" aria-modal="true" aria-label="靖西鹅泉 · 清泉古石桥与喀斯特倒影">
+      <label class="css-modal-backdrop" for="modal-photo-equan" aria-label="关闭大图"></label>
+      <div class="css-modal-card">
+        <img class="photo-dialog-img" src="images/spot-08.jpg" alt="靖西鹅泉 · 清泉古石桥与喀斯特倒影" width="760" height="475">
+        <div class="photo-dialog-bar">
+          <div>
+            <div class="photo-dialog-title">靖西鹅泉 · 清泉古石桥与喀斯特倒影</div>
+            <div class="photo-dialog-credit">风貌参考图</div>
+          </div>
+          <label class="photo-dialog-close" for="modal-photo-equan" tabindex="0">关闭</label>
+        </div>
+      </div>
+    </div>
+<div class="css-modal css-modal-photo-quyang" role="dialog" aria-modal="true" aria-label="靖西渠洋湖 · 喀斯特高原湖泊与环湖风光">
+      <label class="css-modal-backdrop" for="modal-photo-quyang" aria-label="关闭大图"></label>
+      <div class="css-modal-card">
+        <img class="photo-dialog-img" src="images/spot-07.jpg" alt="靖西渠洋湖 · 喀斯特高原湖泊与环湖风光" width="760" height="475">
+        <div class="photo-dialog-bar">
+          <div>
+            <div class="photo-dialog-title">靖西渠洋湖 · 喀斯特高原湖泊与环湖风光</div>
+            <div class="photo-dialog-credit">风貌参考图</div>
+          </div>
+          <label class="photo-dialog-close" for="modal-photo-quyang" tabindex="0">关闭</label>
+        </div>
+      </div>
+    </div>
+    <div class="css-modal css-modal-map" role="dialog" aria-modal="true" aria-label="广西5日手绘风物自驾路线全图">
+  <label class="css-modal-backdrop" for="modal-map" aria-label="关闭路线全图"></label>
+  <div class="css-modal-card">
+    <div class="map-dialog-body"><div class="loop-svg-wrap">
+    <svg class="loop-svg" viewBox="0 0 360 268" role="img" aria-label="广西5日手绘风物自驾路线图">
+      <defs>
+        <linearGradient id="gx-sky-m" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#E7F5EE"/>
+          <stop offset="48%" stop-color="#F5FAF5"/>
+          <stop offset="100%" stop-color="#F2F8F1"/>
+        </linearGradient>
+        <linearGradient id="gx-lake-m" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0%" stop-color="#B9E3DB"/>
+          <stop offset="100%" stop-color="#9BD4CA"/>
+        </linearGradient>
+      </defs>
+      <rect x="0.5" y="0.5" width="359" height="267" rx="11.5" fill="url(#gx-sky-m)" stroke="#CCE0CE" stroke-width="1"/>
+      <g fill="#FFFFFF" opacity="0.82">
+        <path d="M136 22c0-4 3.5-7 8-7 3.2 0 6 1.7 7.2 4.3 1-.5 2.1-.8 3.3-.8 3.6 0 6.5 2.7 6.5 6H136v-2.5z"/>
+        <path d="M214 34c0-3 2.7-5.5 6-5.5 2.4 0 4.5 1.3 5.4 3.2.8-.4 1.7-.6 2.6-.6 2.8 0 5 2 5 4.5h-19v-1.6z"/>
+      </g>
+      <g opacity="0.9">
+        <path d="M14 96 Q24 64 34 96 Q44 58 55 96 Q64 72 72 96 Z" fill="#D5E8D5"/>
+        <path d="M150 132 Q161 96 172 132 Q184 86 197 132 Q208 104 218 132 Z" fill="#CFE5CF"/>
+        <path d="M196 132 Q206 106 216 132 Q225 112 234 132 Z" fill="#DDECDD"/>
+        <path d="M68 182 Q80 148 92 182 Q103 156 114 182 Z" fill="#D5E8D5"/>
+      </g>
+      <path d="M40 72 Q52 60 72 64 Q88 68 86 80 Q80 90 58 88 Q36 86 40 72 Z" fill="url(#gx-lake-m)" opacity="0.88"/>
+      <path d="M51 77 Q54 70 57 77 Z M65 74 Q69 66 73 74 Z M74 80 Q77 75 80 80 Z" fill="#5D9C76"/>
+      <path d="M154 146 Q172 136 184 148 Q196 158 214 148" fill="none" stroke="#B6DFD7" stroke-width="5" stroke-linecap="round"/>
+      <path d="M14 164 Q26 236 146 254" fill="none" stroke="#D7B796" stroke-width="1.4" stroke-dasharray="3 4"/>
+      <text x="20" y="256" font-size="8.5" font-weight="600" fill="#9A7853">中越边境线方向</text>
+
+      <path class="loop-seg-casing" d="M286 202 Q322 144 294 86"/>
+      <path class="loop-seg-casing" d="M294 86 Q244 106 188 142"/>
+      <path class="loop-seg-casing" d="M188 142 Q150 166 110 178"/>
+      <path class="loop-seg-casing" d="M188 142 Q132 110 76 94"/>
+      <path class="loop-seg-casing" d="M76 94 C10 174 88 260 286 202"/>
+
+      <path data-seg="seg-d1" class="loop-seg" d="M286 202 Q322 144 294 86"/>
+      <path data-seg="seg-d2" class="loop-seg" d="M294 86 Q244 106 188 142"/>
+      <path data-seg="seg-d3" class="loop-seg" d="M188 142 Q150 166 110 178"/>
+      <path data-seg="seg-d4" class="loop-seg" d="M188 142 Q132 110 76 94"/>
+      <path data-seg="seg-d5" class="loop-seg" d="M76 94 C10 174 88 260 286 202"/>
+
+      <g class="loop-road-pill" data-seg="seg-d1" transform="translate(291 137)"><rect x="0" y="0" width="52" height="16" rx="8"/><text x="26" y="11" text-anchor="middle">约车进城</text></g>
+      <g class="loop-road-pill" data-seg="seg-d2" transform="translate(226 100)"><rect x="0" y="0" width="66" height="16" rx="8"/><text x="33" y="11" text-anchor="middle">合那最美高速</text></g>
+      <g class="loop-road-pill" data-seg="seg-d3" transform="translate(136 164)"><rect x="0" y="0" width="64" height="16" rx="8"/><text x="32" y="11" text-anchor="middle">轻装往返45m</text></g>
+      <g class="loop-road-pill" data-seg="seg-d4" transform="translate(106 96)"><rect x="0" y="0" width="52" height="16" rx="8"/><text x="26" y="11" text-anchor="middle">G219沿边</text></g>
+      <g class="loop-road-pill" data-seg="seg-d5" transform="translate(130 227)"><rect x="0" y="0" width="76" height="16" rx="8"/><text x="38" y="11" text-anchor="middle">全程高速约2.8h</text></g>
+
+      <g transform="translate(284 48)" stroke="#246E43" stroke-width="1.2" fill="#FFFFFF">
+        <path d="M10 2 L4 9 H16 Z M10 7 L3 14 H17 Z M10 12 L2 19 H18 Z"/><rect x="6" y="19" width="8" height="7" fill="#E3F2E7"/>
+      </g>
+      <g transform="translate(174 104)">
+        <path d="M14 4 L4 12 H24 Z" fill="#C97B36"/><rect x="7" y="12" width="14" height="9" rx="1" fill="#FFF8EE" stroke="#965310" stroke-width="1"/><rect x="12" y="15" width="4" height="6" fill="#C97B36"/>
+      </g>
+      <g transform="translate(96 138)">
+        <path d="M4 16 Q14 10 24 16" fill="none" stroke="#469A8E" stroke-width="2.2" stroke-linecap="round"/><path d="M7 16 V24 M12 14 V25 M17 14 V25 M21 16 V24" stroke="#62B5A9" stroke-width="2" stroke-linecap="round"/><ellipse cx="14" cy="25" rx="11" ry="2.6" fill="#A9DCD4"/>
+      </g>
+      <g transform="translate(84 106)" stroke="#2E6B4A" stroke-width="1.2" fill="#F2F8F3">
+        <path d="M0 10 H24 M2 10 Q6 4 10 10 M10 10 Q14 4 18 10 M18 10 Q21 5 24 10" fill="none"/>
+      </g>
+      <g transform="translate(298 184) rotate(-25)" fill="#246E43">
+        <path d="M0 6 L14 6 L9 1 L11 1 L17 6 L21 6 C22.5 6 22.5 8 21 8 L17 8 L11 13 L9 13 L14 8 L0 8 Z"/>
+      </g>
+
+      <g data-node="node-nanning" class="loop-node-group">
+        <circle class="loop-node-ring" cx="294" cy="86" r="11"/><circle class="loop-node-dot" cx="294" cy="86" r="5.5"/>
+        <text class="loop-node-label" text-anchor="middle" x="294" y="23">D1 南宁市区</text>
+        <text class="loop-node-sub" text-anchor="middle" x="294" y="36">青秀山 · 三街两巷</text>
+      </g>
+      <g data-node="node-mingshi" class="loop-node-group">
+        <circle class="loop-node-ring" cx="188" cy="142" r="11"/><circle class="loop-node-dot" cx="188" cy="142" r="5.5"/>
+        <rect x="146" y="60" width="76" height="16" rx="8" fill="#FFF5E6" stroke="#E8CAA0" stroke-width="1"/>
+        <text x="184" y="71" text-anchor="middle" font-size="8.8" font-weight="700" fill="#965310">D2–D3 连住2晚</text>
+        <text class="loop-node-label" text-anchor="middle" x="184" y="92">明仕田园</text>
+      </g>
+      <g data-node="node-detian" class="loop-node-group">
+        <circle class="loop-node-ring" cx="110" cy="178" r="11"/><circle class="loop-node-dot" cx="110" cy="178" r="5.5"/>
+        <text class="loop-node-label" text-anchor="middle" x="138" y="196">D3 德天瀑布</text>
+        <text class="loop-node-sub" text-anchor="middle" x="138" y="208">下午错峰顺光</text>
+      </g>
+      <g data-node="node-jingxi" class="loop-node-group">
+        <circle class="loop-node-ring" cx="76" cy="94" r="11"/><circle class="loop-node-dot" cx="76" cy="94" r="5.5"/>
+        <text class="loop-node-label" text-anchor="start" x="16" y="30">D4 靖西（宿）</text>
+        <text class="loop-node-sub" text-anchor="start" x="16" y="43">渠洋湖 · 鹅泉日落</text>
+      </g>
+      <g data-node="node-airport" class="loop-node-group">
+        <circle class="loop-node-ring" cx="286" cy="202" r="11"/><circle class="loop-node-dot" cx="286" cy="202" r="5.5"/>
+        <text class="loop-node-label" text-anchor="middle" x="286" y="224">D5 南宁机场</text>
+        <text class="loop-node-sub" text-anchor="middle" x="286" y="237">异店还车返程</text>
+      </g>
+
+      <!-- 4 pure-CSS MPV markers (zero SVG CSS-transform compatibility risk on iOS!) -->
+      <g class="map-mpv-static map-mpv-d2" transform="translate(254 126)"><circle cx="0" cy="0" r="11.5" fill="#246E43" stroke="#FFFFFF" stroke-width="2"/><path d="M-5.5 2 H5.5 V-1 L3.8 -3.8 H-3.8 L-5.5 -1 Z" fill="#FFFFFF"/><circle cx="-3.2" cy="2.8" r="1.3" fill="#D7F2E1"/><circle cx="3.2" cy="2.8" r="1.3" fill="#D7F2E1"/></g>
+      <g class="map-mpv-static map-mpv-d3" transform="translate(148 162)"><circle cx="0" cy="0" r="11.5" fill="#246E43" stroke="#FFFFFF" stroke-width="2"/><path d="M-5.5 2 H5.5 V-1 L3.8 -3.8 H-3.8 L-5.5 -1 Z" fill="#FFFFFF"/><circle cx="-3.2" cy="2.8" r="1.3" fill="#D7F2E1"/><circle cx="3.2" cy="2.8" r="1.3" fill="#D7F2E1"/></g>
+      <g class="map-mpv-static map-mpv-d4" transform="translate(134 124)"><circle cx="0" cy="0" r="11.5" fill="#246E43" stroke="#FFFFFF" stroke-width="2"/><path d="M-5.5 2 H5.5 V-1 L3.8 -3.8 H-3.8 L-5.5 -1 Z" fill="#FFFFFF"/><circle cx="-3.2" cy="2.8" r="1.3" fill="#D7F2E1"/><circle cx="3.2" cy="2.8" r="1.3" fill="#D7F2E1"/></g>
+      <g class="map-mpv-static map-mpv-d5" transform="translate(162 218)"><circle cx="0" cy="0" r="11.5" fill="#246E43" stroke="#FFFFFF" stroke-width="2"/><path d="M-5.5 2 H5.5 V-1 L3.8 -3.8 H-3.8 L-5.5 -1 Z" fill="#FFFFFF"/><circle cx="-3.2" cy="2.8" r="1.3" fill="#D7F2E1"/><circle cx="3.2" cy="2.8" r="1.3" fill="#D7F2E1"/></g>
+    </svg>
+    <!-- Pure HTML <label> clickable hotspots over all 5 map stations (100% iPhone & Zero-JS safe!) -->
+    <label class="map-hotspot" for="day-r-0" style="left:69%;top:3%;width:28%;height:34%;" aria-label="切换至 D1 南宁市区过夜"></label>
+    <label class="map-hotspot" for="day-r-1" style="left:39%;top:21%;width:24%;height:36%;" aria-label="切换至 D2 大新明仕田园连住2晚"></label>
+    <label class="map-hotspot" for="day-r-2" style="left:21%;top:50%;width:29%;height:30%;" aria-label="切换至 D3 德天跨国瀑布"></label>
+    <label class="map-hotspot" for="day-r-3" style="left:3%;top:6%;width:32%;height:36%;" aria-label="切换至 D4 靖西渠洋湖与鹅泉"></label>
+    <label class="map-hotspot" for="day-r-4" style="left:67%;top:68%;width:30%;height:26%;" aria-label="切换至 D5 南宁吴圩机场还车"></label>
+  </div></div>
+    <div class="photo-dialog-bar">
+      <div>
+        <div class="photo-dialog-title">广西 5 日风物自驾手绘环线图</div>
+        <div class="photo-dialog-credit">点击地图任意站点可直接切换对应日程</div>
+      </div>
+      <label class="photo-dialog-close" for="modal-map" tabindex="0">关闭</label>
+    </div>
+  </div>
+</div>
+  </div>
+
+  <div class="sr-only" id="sr-live" aria-live="polite"></div>
+
+  <script>
+(function () {
+  "use strict";
+  document.documentElement.classList.add("has-js");
+  var STORAGE_KEY = "guangxi-trip-pending-v3";
+
+  function elOf(t) {
+    return t && t.nodeType === 1 ? t : t && t.parentElement ? t.parentElement : null;
+  }
+
+  // Scroll only the horizontal day-strip container on mobile (never yank vertical page scroll)
+  var dayStrip = document.querySelector(".day-strip");
+  var radios = document.querySelectorAll('input[name="trip-day"]');
+  radios.forEach(function (r, idx) {
+    r.addEventListener("change", function () {
+      if (!r.checked) return;
+      var tab = document.querySelector('.day-tab-' + idx);
+      if (dayStrip && tab && dayStrip.scrollWidth > dayStrip.clientWidth) {
+        var targetLeft = Math.max(0, tab.offsetLeft - (dayStrip.clientWidth - tab.offsetWidth) / 2);
+        dayStrip.scrollLeft = targetLeft;
+      }
+      var live = document.getElementById("sr-live");
+      if (live && tab) live.textContent = "已切换至 " + tab.textContent.trim();
+    });
+  });
+
+  // Expand / collapse all details in active day
+  document.addEventListener("click", function (e) {
+    var target = elOf(e.target);
+    if (!target) return;
+
+    var toggleAll = target.closest("[data-toggle-all]");
+    if (toggleAll) {
+      var idx = toggleAll.getAttribute("data-toggle-all");
+      var view = document.querySelector('.day-view-' + idx);
+      if (!view) return;
+      var boxes = view.querySelectorAll(".leg-more");
+      var allOpen = Array.prototype.every.call(boxes, function (b) { return b.open; });
+      boxes.forEach(function (b) { b.open = !allOpen; });
+      toggleAll.textContent = allOpen ? "展开全部详情" : "收起全部详情";
+      return;
+    }
+
+    var copyBtn = target.closest("[data-copy-place]");
+    if (copyBtn) {
+      var place = copyBtn.getAttribute("data-copy-place");
+      var done = function () {
+        var span = copyBtn.querySelector("span");
+        if (span) {
+          span.textContent = "已复制";
+          setTimeout(function () { span.textContent = "复制地名"; }, 1600);
+        }
+      };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(place).then(done).catch(function () { fallbackCopy(place, done); });
+      } else {
+        fallbackCopy(place, done);
+      }
+    }
+  });
+
+  // Keyboard support for labels + Escape to close any open lightbox modal
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape") {
+      document.querySelectorAll(".modal-chk:checked").forEach(function (c) { c.checked = false; });
+      return;
+    }
+    if (e.key === "Enter" || e.key === " ") {
+      var target = elOf(e.target);
+      if (target && target.tagName === "LABEL" && target.getAttribute("for")) {
+        e.preventDefault();
+        var inp = document.getElementById(target.getAttribute("for"));
+        if (inp) {
+          if (inp.type === "checkbox") inp.checked = !inp.checked;
+          else inp.checked = true;
+          inp.dispatchEvent(new Event("change", { bubbles: true }));
+        }
+      }
+    }
+  });
+
+  // Pending checklist persistence & live counter
+  var pendChecks = document.querySelectorAll(".pending-checkbox");
+  var pendCountEl = document.getElementById("pending-count");
+  function updatePendingCount() {
+    var total = pendChecks.length;
+    var rem = 0;
+    var saved = [];
+    pendChecks.forEach(function (c) {
+      if (c.checked) saved.push(c.getAttribute("data-pending-id"));
+      else rem++;
+    });
+    if (pendCountEl) {
+      pendCountEl.textContent = rem === 0 ? "全部已核对" : rem + " / " + total + " 项待定";
+      pendCountEl.classList.toggle("is-pending", rem > 0);
+    }
+    try { window.localStorage.setItem(STORAGE_KEY, JSON.stringify(saved)); } catch (_) {}
+  }
+  try {
+    var raw = window.localStorage.getItem(STORAGE_KEY);
+    if (raw) {
+      var arr = JSON.parse(raw);
+      if (Array.isArray(arr)) {
+        pendChecks.forEach(function (c) {
+          if (arr.indexOf(c.getAttribute("data-pending-id")) !== -1) c.checked = true;
+        });
+      }
+    }
+  } catch (_) {}
+  updatePendingCount();
+  pendChecks.forEach(function (c) { c.addEventListener("change", updatePendingCount); });
+
+  function fallbackCopy(text, cb) {
+    var ta = document.createElement("textarea");
+    ta.value = text;
+    ta.style.position = "fixed";
+    ta.style.opacity = "0";
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand("copy"); cb(); } catch (_) {}
+    document.body.removeChild(ta);
+  }
+})();
+  </script>
+</body>
+</html>
